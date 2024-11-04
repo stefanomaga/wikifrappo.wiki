@@ -1,4 +1,6 @@
-# MAC Address
+# RESOUCES
+
+## MAC Address
 
 How to locate Wired (Ethernet) MAC Address:
 1. From the desktop, click the **Microsoft icon** in the bottom left-hand corner.
@@ -7,7 +9,7 @@ How to locate Wired (Ethernet) MAC Address:
 4. On the Status section, click the View hardware and connection properties link at the bottom of the page.
 5. Under the **Properties** section, locate the Ethernet connection and the MAC Address is listed next to **Physical address (MAC)**.
 
-# Graphics Card
+## Graphics Card
 
 What graphics card do I have?
 Here’s how to find out info on what graphics card you have:
@@ -16,7 +18,7 @@ Here’s how to find out info on what graphics card you have:
 
 > If you double-click the name of the card, you can view device properties, inspect the details of your driver, and identify any driver updates available.
 
-# CPU
+## CPU
 
 Find Your CPU in the Control Panel
 
@@ -25,10 +27,13 @@ Windows 10 and Windows 11 users can also find this information in the Control Pa
 > You can also press Windows+Pause on your keyboard to instantly open this window.
 2. Your computer's CPU model and speed are displayed to the right of **"Processor"** under the System heading.
 
-# Device Name
+## Device Name
 
 Find your computer name in Windows 10
 
 1. Open the **Control Panel**.
 2. Click System and Security > **System**.
 3. On the View basic information about your computer page, see the Full computer name under the section Computer name or **Device name**, domain, and workgroup settings.
+
+
+# NETWORK
