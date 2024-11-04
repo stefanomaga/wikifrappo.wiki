@@ -9,7 +9,7 @@ How to locate Wired (Ethernet) MAC Address:
 
 # Graphics Card
 
-_What graphics card do I have? _
+What graphics card do I have?
 Here’s how to find out info on what graphics card you have:
 1. In the desktop search bar, start typing **Device Manager** and select it when the option appears.
 2. Click the arrow next to **Display adapters** and the name and model of your GPU will appear right below.
@@ -21,6 +21,6 @@ Here’s how to find out info on what graphics card you have:
 Find Your CPU in the Control Panel
 
 Windows 10 and Windows 11 users can also find this information in the Control Panel, but it now open the "About" page in the Settings app. Even so, here is how it works. 
-1. Head to **Control Panel **> System and Security > **System **to open it. 
+1. Head to **Control Panel** > System and Security > **System** to open it. 
 > You can also press Windows+Pause on your keyboard to instantly open this window.
 2. Your computer's CPU model and speed are displayed to the right of **"Processor"** under the System heading.
