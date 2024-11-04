@@ -35,6 +35,19 @@ Find your computer name in Windows 10
 2. Click System and Security > **System**.
 3. On the View basic information about your computer page, see the Full computer name under the section Computer name or **Device name**, domain, and workgroup settings.
 
+## Disk Size
+
+Checking Hard Disc Storage on Different Devices
+1. On Windows, open **“Settings”** in the Start menu, then navigate to **“System”**.
+2. Click the **“Storage”** tab to review your hard drive’s space usage.
+
+## SSD
+
+1. Select the search bar at the bottom of the screen.
+2. Type defrag.
+3. Click **Defragment and Optimize Drives**.
+4. Check what's listed under **Media type** for your hard drive to determine if it's a solid-state drive (SSD) or a hard disk drive (HDD).
+
 ## Manufacturer
 
 1. Open the **Start **menu by click the Windows logo in the corner of your screen, or by pressing the Windows key on your keyboard. 
