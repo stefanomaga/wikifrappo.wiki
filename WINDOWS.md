@@ -1,4 +1,4 @@
-# Wired (Ethernet) MAC Address
+# MAC Address
 
 How to locate Wired (Ethernet) MAC Address:
 1. From the desktop, click the **Microsoft icon** in the bottom left-hand corner.
