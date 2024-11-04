@@ -7,9 +7,9 @@ How to locate Wired (Ethernet) MAC Address:
 4. On the Status section, click the View hardware and connection properties link at the bottom of the page.
 5. Under the **Properties** section, locate the Ethernet connection and the MAC Address is listed next to **Physical address (MAC)**.
 
-# What graphics card do I have?
+# Graphics Card
 
-Here’s how to find out info on what graphics card you have:
+What graphics card do I have? Here’s how to find out info on what graphics card you have:
 1. In the desktop search bar, start typing **Device Manager** and select it when the option appears.
 2. Click the arrow next to **Display adapters** and the name and model of your GPU will appear right below.
 
