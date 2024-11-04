@@ -35,6 +35,13 @@ Find your computer name in Windows 10
 2. Click System and Security > **System**.
 3. On the View basic information about your computer page, see the Full computer name under the section Computer name or **Device name**, domain, and workgroup settings.
 
+## Manufacturer
+
+1. Open the **Start **menu by click the Windows logo in the corner of your screen, or by pressing the Windows key on your keyboard. 
+2. With the Start menu open, start typing "System Information" - as you type, your computer will automatically start searching.
+3. Click on the search result **"System Information"**
+4. Inside the System Information window, select **System Summary**. 
+5. You will then see information listed for OS Name, Version, **System Manufacturer** and System Model.
 
 # NETWORK
 
@@ -55,3 +62,7 @@ Find your computer name in Windows 10
 3. Enable relative features and allows it through the system firewall.
 
 * Win + R to open "Run", type **"Optionalfeatures"** and press Enter, check all the contents of **"SMB 1.0 / CIFS File Sharing Support"** in the "Windows Features" interface, then **"OK"**. **Restart** the system.
+
+## Enter Network Credentials
+
+[✨How to Fix "Enter Network Credentials" Error File Sharing in Windows 11, 10, 8.1➡️ Easy Solution🔥](https://www.youtube.com/watch?v=LX_0ENANp8k)
