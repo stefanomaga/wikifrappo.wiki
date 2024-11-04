@@ -1,4 +1,4 @@
-# Wired (Ethernet) MAC Address:
+# Wired (Ethernet) MAC Address
 
 How to locate Wired (Ethernet) MAC Address:
 
