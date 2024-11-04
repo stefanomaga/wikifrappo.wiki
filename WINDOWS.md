@@ -21,5 +21,5 @@ Find Your CPU in the Control Panel
 
 Windows 10 and Windows 11 users can also find this information in the Control Panel, but it now open the "About" page in the Settings app. Even so, here is how it works. 
 1. Head to **Control Panel **> System and Security > **System **to open it. 
-You can also press Windows+Pause on your keyboard to instantly open this window.
+\nYou can also press Windows+Pause on your keyboard to instantly open this window.
 2. Your computer's CPU model and speed are displayed to the right of **"Processor"** under the System heading.
