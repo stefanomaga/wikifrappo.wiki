@@ -24,3 +24,11 @@ Windows 10 and Windows 11 users can also find this information in the Control Pa
 1. Head to **Control Panel** > System and Security > **System** to open it. 
 > You can also press Windows+Pause on your keyboard to instantly open this window.
 2. Your computer's CPU model and speed are displayed to the right of **"Processor"** under the System heading.
+
+# Device Name
+
+Find your computer name in Windows 10
+
+1. Open the **Control Panel**.
+2. Click System and Security > **System**.
+3. On the View basic information about your computer page, see the Full computer name under the section Computer name or **Device name**, domain, and workgroup settings.
