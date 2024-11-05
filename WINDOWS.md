@@ -79,3 +79,25 @@ Checking Hard Disc Storage on Different Devices
 ## Enter Network Credentials
 
 [✨How to Fix "Enter Network Credentials" Error File Sharing in Windows 11, 10, 8.1➡️ Easy Solution🔥](https://www.youtube.com/watch?v=LX_0ENANp8k)
+
+# OPERATING SYSTEM 
+
+## Factory Reset - Win11
+
+To factory reset Windows 11 without an admin password using the Windows Recovery Environment:
+1. Turn on your PC and wait for the login screen to appear. In  the bottom right corner, click on the **Power** options. It will show the **Restart** and **Shutdown** options. Don't click either just yet.
+2. Press and hold the **Shift key** on your keyboard and click the **Restart** button. If required, click on **Restart Anyway** to force restart your PC. Release the **Shift** key when you see the **"please wait"** screen.
+3. Your PC will now restart and enter the Windows Recovery Environment.
+4. In the **Choose an option** screen, click on the **Troubleshoot** option.
+5. In the Troubleshoot screen, click on **Reset this PC**.
+6. In the Reset this PC screen, you will be presented with two options. The **Keep my files** option will remove all the third-party apps and settings from your PC, but keep your personal files such as documents, media, etc. If you want to remove everything, then select **Remove everything**.
+7. Next, you will be presented with two options again to reinstall Windows. If you select **Cloud Download**, Windows will first download the required operating system files and then perform a reinstall. In comparison, **Local Reinstall** will use the existing system files from the device to reinstall Windows.
+8. To speed up the process, select **Local reinstall**. If that does not work, you can use the Cloud download option.
+9. In the **Are you ready to reset this device** screen, click on the Reset button to confirm the action and start the reset process.
+
+> During the process, Windows will first reset your device to remove all the data, unless you have selected the Keep my files option, and then reinstall the operating system. It may take a while to complete the process, so leave your device idle and connected to the power outlet.
+
+> If the reset process fails and requests additional system files, use the Cloud download option to perform a reset and try again. This often happens if your existing Windows installation is missing critical system files or corrupted
+
+[How to Factory Reset Windows 11 Without the Admin Password](https://www.makeuseof.com/windows-11-factory-reset-without-admin-password/)
+
