@@ -75,6 +75,65 @@ There's no relationship between nested packages in Java.
 
 [How do java Imports work (swing)?](https://stackoverflow.com/questions/31144154/how-do-java-imports-work-swing)
 
+## Disable JButton
+
+> You need that code to be in the actionPerformed(...) of the ActionListener registered with the Start button, not for the Start button itself.
+
+You can add a simple ActionListener like this:     
+     
+      JButton startButton = new JButton("Start");
+      startButton.addActionListener(new ActionListener() {
+       public void actionPerformed(ActionEvent ae) {
+        startButton.setEnabled(false);
+        stopButton.setEnabled(true);
+       }
+      }
+     );
+
+> note that your startButton above will need to be `final` in the above example if you want to create the anonymous listener in local scope.
+
+[How to disable javax.swing.JButton in java?](https://stackoverflow.com/questions/1625855/how-to-disable-javax-swing-jbutton-in-java)
+
+## Undecorated
+
+Here's a related example using `setUndecorated()` to disable the frame decorations.
+
+    import java.awt.EventQueue;
+    import java.awt.event.ActionEvent;
+    import javax.swing.AbstractAction;
+    import javax.swing.JButton;
+    import javax.swing.JFrame;
+    import javax.swing.JLabel;
+    import javax.swing.JPanel;
+
+    public class FrameTest implements Runnable {
+
+        public static void main(String[] args) {
+            EventQueue.invokeLater(new FrameTest());
+        }
+
+        @Override
+        public void run() {
+            JFrame f = new JFrame();
+            f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+            f.setUndecorated(true);
+            JPanel panel = new JPanel();
+            panel.add(new JLabel("Stackoverflow!"));
+            panel.add(new JButton(new AbstractAction("Close") {
+                @Override
+                public void actionPerformed(ActionEvent e) {
+                    System.exit(0);
+                }
+            }));
+            f.add(panel);
+            f.pack();
+            f.setLocationRelativeTo(null);
+            f.setVisible(true);
+        }
+    }
+
+[How do I remove the maximize and minimize buttons from a JFrame?](https://stackoverflow.com/questions/2665355/how-do-i-remove-the-maximize-and-minimize-buttons-from-a-jframe)
+
 # INTELLIJ IDEA
 
 [How to export executable JAR from IntelliJ Project](https://www.youtube.com/watch?v=ZlyTn8PZ3Fc)
