@@ -48,6 +48,15 @@ The program first prints ‘Sleeping…’, then waits for 1 second, and finally
 
 [Thread.sleep(): Your Guide to Pausing Execution in Java](https://ioflood.com/blog/java-sleep/)
 
+# SWING
+
+## Import
+
+There's no relationship between nested packages in Java.
+`javax.swing.*` will only import classes directly found in `javax.swing`, `javax.swing.border` is considered a different unrelated package altogether from a language standpoint.
+
+[How do java Imports work (swing)?](https://stackoverflow.com/questions/31144154/how-do-java-imports-work-swing)
+
 # INTELLIJ IDEA
 
 [How to export executable JAR from IntelliJ Project](https://www.youtube.com/watch?v=ZlyTn8PZ3Fc)
