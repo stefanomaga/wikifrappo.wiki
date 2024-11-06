@@ -286,6 +286,40 @@ The following example sets a GridLayout with three rows and two columns as its l
 
 [Demonstration of File dialog boxes : File Chooser « Swing JFC « Java](http://www.java2s.com/Code/Java/Swing-JFC/DemonstrationofFiledialogboxes.htm)
 
+## Show Open Dialog
+
+> Usually, the parent class passed to JDialogs is the main JFrame of the application. 
+> Among other things, this allows for the dialog to be centered over the app's window.
+
+> Hopefully your action class will have access to the main frame and can pass a reference to it. 
+> One way to achieve this might be to pass the main frame as an argument to the `ActionUsuels` constructor.
+
+> Failing that, `null` is also a valid parent specification. 
+> Given `null`, the dialog is centered on the screen but generally works OK anyway.
+
+[How to use JFileChooser.showOpenDialog() in a non component class?](https://stackoverflow.com/questions/1974807/how-to-use-jfilechooser-showopendialog-in-a-non-component-class)
+
+
+## JFrame Location
+
+You can do this yourself by calculating the position based on the size of the screen and the frame.
+
+    static void setLocationToTopRight(JFrame frame) {
+        GraphicsConfiguration config = frame.getGraphicsConfiguration();
+        Rectangle bounds = config.getBounds();
+        Insets insets = Toolkit.getDefaultToolkit().getScreenInsets(config);
+
+        int x = bounds.x + bounds.width - insets.right - frame.getWidth();
+        int y = bounds.y + insets.top;
+        frame.setLocation(x, y);
+    }
+
+> The screen insets include places where a window is not expected to occupy, like task bars and the Mac menu bar. 
+> It's possible there is an OS where you can place something on the right side of the screen which would interfere with the window placement if you didn't subtract the insets. 
+> (I think Ubuntu can do that, actually, but I don't remember whether a window is placed on top of or behind the menu.)
+
+[How can I set jFrame Location at right of Screen?](https://stackoverflow.com/questions/50498314/how-can-i-set-jframe-location-at-right-of-screen)
+
 # INTELLIJ IDEA
 
 [How to export executable JAR from IntelliJ Project](https://www.youtube.com/watch?v=ZlyTn8PZ3Fc)
