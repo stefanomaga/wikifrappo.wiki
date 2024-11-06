@@ -3,6 +3,7 @@
 ## JAR
 
 Run jar file in command prompt
+
 `java -jar <jar-file-name>.jar`
 
 [Run jar file in command prompt](https://stackoverflow.com/questions/5774970/run-jar-file-in-command-prompt)
@@ -18,6 +19,7 @@ File **listFiles()** method in Java with Examples
 > One of the function does not have any parameter, the second function takes FilenameFilter object as parameter, the third function takes FileFilter object as parameter.
 
 Function Signature:
+
 `public File[] listFiles()`
 
 [File listFiles() method in Java with Examples](https://www.geeksforgeeks.org/file-listfiles-method-in-java-with-examples/)
@@ -29,9 +31,25 @@ Function Signature:
 > The function returns true if the file is renamed else returns false
 
 Function Signature:
+
 `public boolean renameTo(File destination)`
 
 [File renameTo() method in Java with examples](https://www.geeksforgeeks.org/file-renameto-method-in-java-with-examples/)
+
+# IMAGE
+
+There's a much easier way to load and set an image as a frame icon:
+
+`frame.setIconImage(new ImageIcon(getClass().getResource("/resources/icon.gif")).getImage());`
+
+> You don't even have to use a try-catch block because `ImageIcon` does not throw any declared exceptions. 
+> And due to `getClass().getResource()`, it works both from file system and from a jar depending how you run your application.
+
+If you need to check whether the image is available, you can check if the URL returned by `getResource()` is `null`:
+
+`URL url = getClass().getResource("/resources/icon.gif");`
+
+[Loading resources like images while running project distributed as JAR archive](https://stackoverflow.com/questions/9864267/loading-resources-like-images-while-running-project-distributed-as-jar-archive)
 
 # THREAD
 
