@@ -166,6 +166,46 @@ Example to change TitleBar icon in Java Swing
 
 [How to change TitleBar icon in Java AWT and Swing](https://www.javatpoint.com/how-to-change-titlebar-icon-in-java-awt-swing#:~:text=How%20to%20change%20TitleBar%20icon%20in%20Java%20AWT%20and%20Swing&text=The%20setIconImage()%20method%20of,class%20in%20AWT%20and%20Swing.)
 
+## Grid Layout
+
+> **GridLayout** arranges components into regularly spaced rows and columns. 
+> The components are arbitrarily resized to fit the grid; their minimum and preferred sizes are consequently ignored. 
+> **GridLayout** is most useful for arranging identically sized objects—perhaps a set of **JPanels**, each using a different layout manager.
+
+> **GridLayout** takes the number of rows and columns in its constructor. 
+> If you subsequently give it too many objects to manage, it adds extra columns to make the objects fit. 
+> You can also set the number of rows or columns to **0**, which means that you don’t care how many elements the layout manager packs in that dimension. > For example, **GridLayout(2,0)** requests a layout with two rows and an unlimited number of columns; if you put 10 components into this layout, you’ll get 2 rows of 5 columns each.
+
+The following example sets a GridLayout with three rows and two columns as its layout manager:
+
+    //file: Grid.java
+    import java.awt.*;
+    import java.awt.event.*;
+    import javax.swing.*;
+
+    public class Grid extends JPanel {
+
+      public Grid() {
+        setLayout(new GridLayout(3, 2));
+        add(new JButton("One"));
+        add(new JButton("Two"));
+        add(new JButton("Three"));
+        add(new JButton("Four"));
+        add(new JButton("Five"));
+      }
+
+      public static void main(String[] args) {
+        JFrame frame = new JFrame("Grid");
+        frame.setDefaultCloseOperation( JFrame.EXIT_ON_CLOSE );
+        frame.setSize(200, 200);
+        frame.setLocation(200, 200);
+        frame.setContentPane(new Grid());
+        frame.setVisible(true);
+      }
+    }
+
+[GridLayout](https://www.oreilly.com/library/view/learning-java-4th/9781449372477/ch19s02.html#:~:text=GridLayout%20arranges%20components%20into%20regularly,using%20a%20different%20layout%20manager.)
+
 # INTELLIJ IDEA
 
 [How to export executable JAR from IntelliJ Project](https://www.youtube.com/watch?v=ZlyTn8PZ3Fc)
