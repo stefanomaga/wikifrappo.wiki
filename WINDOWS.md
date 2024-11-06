@@ -101,3 +101,15 @@ To factory reset Windows 11 without an admin password using the Windows Recovery
 
 [How to Factory Reset Windows 11 Without the Admin Password](https://www.makeuseof.com/windows-11-factory-reset-without-admin-password/)
 
+## File Explorer Refresh
+
+Try resetting the folders and check if it helps.
+1. Click the Start button, type **Folder Options** in the Start Search box and press Enter.
+2. Click **View** tab.
+3. Click **Reset** folders.
+4. Click **Apply**, click OK.
+
+If that doesn’t help, then create a new user account.
+* To do this, please go to Control **Panel** -> **View by: Category** -> **Add or remove user accounts** -> **Create a new account**. 
+
+[I have to keep pressing F5 (Refresh) when viewing my saved files](https://answers.microsoft.com/en-us/windows/forum/all/i-have-to-keep-pressing-f5-refresh-when-viewing-my/a89e44ac-bce6-4aa7-b333-26c0b870a133)
