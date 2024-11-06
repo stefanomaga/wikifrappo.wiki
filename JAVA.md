@@ -134,6 +134,38 @@ Here's a related example using `setUndecorated()` to disable the frame decoratio
 
 [How do I remove the maximize and minimize buttons from a JFrame?](https://stackoverflow.com/questions/2665355/how-do-i-remove-the-maximize-and-minimize-buttons-from-a-jframe)
 
+## Title Bar
+
+How to change TitleBar icon in Java AWT and Swing
+> The setIconImage() method of Frame class is used to change the icon of Frame or Window. 
+> It changes the icon which is displayed at the left side of Frame or Window.
+
+> The Toolkit class is used to get instance of Image class in **AWT** and **Swing**.
+
+> Toolkit class is the **abstract super** class of every implementation in the Abstract Window Toolkit(AWT). 
+> Subclasses of Toolkit are used to bind various components. 
+> It inherits **Object class**.
+
+Example to change TitleBar icon in Java Swing
+
+    import javax.swing.*;  
+    import java.awt.*;  
+    class IconExample {   
+     IconExample(){   
+      JFrame f=new JFrame();   
+      Image icon = Toolkit.getDefaultToolkit().getImage("D:\\icon.png");  
+      f.setIconImage(icon);  
+      f.setLayout(null);   
+      f.setSize(200,200);   
+      f.setVisible(true);   
+     }   
+     public static void main(String args[]){   
+      new ToolkitExample();   
+     }   
+    }  
+
+[How to change TitleBar icon in Java AWT and Swing](https://www.javatpoint.com/how-to-change-titlebar-icon-in-java-awt-swing#:~:text=How%20to%20change%20TitleBar%20icon%20in%20Java%20AWT%20and%20Swing&text=The%20setIconImage()%20method%20of,class%20in%20AWT%20and%20Swing.)
+
 # INTELLIJ IDEA
 
 [How to export executable JAR from IntelliJ Project](https://www.youtube.com/watch?v=ZlyTn8PZ3Fc)
