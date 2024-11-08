@@ -117,6 +117,20 @@ To factory reset Windows 11 without an admin password using the Windows Recovery
 
 [Give your PC a Fresh Start](https://support.microsoft.com/en-us/windows/give-your-pc-a-fresh-start-0ef73740-b927-549b-b7c9-e6f2b48d275e#ID0EBD=Windows_10)
 
+## Reset Workaround - Windows 10
+
+As a workaround for this issue, do this:
+1. Open an elevated command prompt. 
+2. To do this, select **Start**, type **command prompt** or **cmd** in the **Search box**, right-click (or long-press) **Command Prompt**, and then select **Run as administrator**. 
+3. If you are prompted for an administrator password or for a confirmation, type the password, or select **Allow**.
+4. Type the following command, and then press **Enter**:
+
+`dism /online /cleanup-image /restorehealth`
+
+5. Once that's completed, reboot your system, and attempt to **Reset this PC** again.
+
+["There was a problem when resetting your PC. No changes were made." error after attempting to Reset this PC](https://support.microsoft.com/en-us/topic/-there-was-a-problem-when-resetting-your-pc-no-changes-were-made-error-after-attempting-to-reset-this-pc-365f1c42-6928-63ed-dd84-bb264cdad5a8)
+
 ## File Explorer - Files Refresh 
 
 Try resetting the folders and check if it helps.
