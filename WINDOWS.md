@@ -101,6 +101,22 @@ To factory reset Windows 11 without an admin password using the Windows Recovery
 
 [How to Factory Reset Windows 11 Without the Admin Password](https://www.makeuseof.com/windows-11-factory-reset-without-admin-password/)
 
+## Fresh Start - Windows 10
+
+> Resetting your PC lets you perform a clean reinstallation and update of Windows while keeping your personal data and most Windows settings intact. 
+> In some cases, a clean installation may improve your device's performance, security, browsing experience, and battery life. 
+
+* To reset your PC, go to **Start**  > **Settings**  > **Update & Security**  > **Recovery**  > **Reset this PC** > **Get Started**. Then, select Keep my files, choose cloud or local, change your settings, and set **Restore preinstalled apps?** to **No**. 
+
+> **Note:** If you don't see the option to **Restore preinstalled apps**, it means your PC doesn't have preinstalled apps configured.
+
+1. In versions of Windows 10 prior to version 2004 this feature was called **Fresh Start** and to use it you'd select **Start**  > **Settings**  > **Update & security**  > **Windows Defender** > **Device performance & health**. 
+2. Under **Fresh Start**, select **Additional info** > **Get Started**. 
+
+> **Important:** Resetting your PC (or using **Fresh Start**) will remove most of your apps, including Microsoft Office, third-party anti-virus software, and desktop apps that came pre-installed on your device. You will not be able to recover removed apps, and will need to manually reinstall these apps. You may also lose your digital licenses and digital content associated with apps, which may impact your ability to use these apps or app-related content you paid for.
+
+[Give your PC a Fresh Start](https://support.microsoft.com/en-us/windows/give-your-pc-a-fresh-start-0ef73740-b927-549b-b7c9-e6f2b48d275e#ID0EBD=Windows_10)
+
 ## File Explorer - Files Refresh 
 
 Try resetting the folders and check if it helps.
