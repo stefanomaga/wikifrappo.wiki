@@ -354,6 +354,12 @@ You can do this yourself by calculating the position based on the size of the sc
 
 [Java rounded corners on JFrame?](https://stackoverflow.com/questions/18935558/java-rounded-corners-on-jframe)
 
+## SetBorder
+
+`setBorder(BorderFactory.createEmptyBorder(int top, int left, int bottom, int right));`
+
+[setting horizontal and vertical margins](https://stackoverflow.com/questions/5854005/setting-horizontal-and-vertical-margins)
+
 ## ImageIcon Load
 
 There's a much easier way to load and set an image as a frame icon:
