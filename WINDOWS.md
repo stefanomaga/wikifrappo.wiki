@@ -80,6 +80,10 @@ Checking Hard Disc Storage on Different Devices
 
 [✨How to Fix "Enter Network Credentials" Error File Sharing in Windows 11, 10, 8.1➡️ Easy Solution🔥](https://www.youtube.com/watch?v=LX_0ENANp8k)
 
+## Rai Drive
+
+![image](https://github.com/user-attachments/assets/e84bac68-4468-47aa-a921-6cfd071c431c)
+
 # OPERATING SYSTEM 
 
 ## Factory Reset - Win11
