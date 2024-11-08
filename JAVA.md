@@ -44,20 +44,21 @@ Function Signature:
 
 [File renameTo() method in Java with examples](https://www.geeksforgeeks.org/file-renameto-method-in-java-with-examples/)
 
-# IMAGE
+## Properties File Load
 
-There's a much easier way to load and set an image as a frame icon:
+> If the file is placed under target/classes after compiling, then it is already in a directory that is part of the build path. The directory src/main/resources is the Maven default directory for such resources, and it is automatically placed to the build path by the Eclipse Maven plugin (M2E). So, there is no need to move your properties file.
 
-`frame.setIconImage(new ImageIcon(getClass().getResource("/resources/icon.gif")).getImage());`
+The other topic is, how to retrieve such resources. Resources in the build path are automatically in the class path of the running Java program. Considering this, you should always load such resources with a class loader. Example code:
 
-> You don't even have to use a try-catch block because `ImageIcon` does not throw any declared exceptions. 
-> And due to `getClass().getResource()`, it works both from file system and from a jar depending how you run your application.
+    String resourceName = "myconf.properties"; // could also be a constant
+    ClassLoader loader = Thread.currentThread().getContextClassLoader();
+    Properties props = new Properties();
+    try(InputStream resourceStream = loader.getResourceAsStream(resourceName)) {
+        props.load(resourceStream);
+    }
+    // use props here ...
 
-If you need to check whether the image is available, you can check if the URL returned by `getResource()` is `null`:
-
-`URL url = getClass().getResource("/resources/icon.gif");`
-
-[Loading resources like images while running project distributed as JAR archive](https://stackoverflow.com/questions/9864267/loading-resources-like-images-while-running-project-distributed-as-jar-archive)
+[Cannot load properties file from resources directory](https://stackoverflow.com/questions/20348657/cannot-load-properties-file-from-resources-directory)
 
 # THREAD
 
@@ -339,6 +340,21 @@ You can do this yourself by calculating the position based on the size of the sc
 > If you want to check for all active frames, you can use `Frame.getFrames()`. If all Windows/Frames are disposed of, then use a debugger to check for any non-daemon threads that are still running.
 
 [How to close a Java Swing application from the code](https://stackoverflow.com/questions/258099/how-to-close-a-java-swing-application-from-the-code)
+
+## ImageIcon Load
+
+There's a much easier way to load and set an image as a frame icon:
+
+`frame.setIconImage(new ImageIcon(getClass().getResource("/resources/icon.gif")).getImage());`
+
+> You don't even have to use a try-catch block because `ImageIcon` does not throw any declared exceptions. 
+> And due to `getClass().getResource()`, it works both from file system and from a jar depending how you run your application.
+
+If you need to check whether the image is available, you can check if the URL returned by `getResource()` is `null`:
+
+`URL url = getClass().getResource("/resources/icon.gif");`
+
+[Loading resources like images while running project distributed as JAR archive](https://stackoverflow.com/questions/9864267/loading-resources-like-images-while-running-project-distributed-as-jar-archive)
 
 ## ImageIcon Resize
 
