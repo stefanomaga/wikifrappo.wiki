@@ -8,6 +8,10 @@ Run jar file in command prompt
 
 [Run jar file in command prompt](https://stackoverflow.com/questions/5774970/run-jar-file-in-command-prompt)
 
+## Batch
+
+[How to Create Batch file to run Java Executable jar | Pradeep Nailwal](https://www.youtube.com/watch?v=tYi1mlS94Yw)
+
 # FILE
 
 ## List Files
