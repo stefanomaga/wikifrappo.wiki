@@ -340,6 +340,21 @@ You can do this yourself by calculating the position based on the size of the sc
 
 [How to close a Java Swing application from the code](https://stackoverflow.com/questions/258099/how-to-close-a-java-swing-application-from-the-code)
 
+## ImageIcon Resize
+
+> Resizing the icon is not straightforward. You need to use Java's graphics 2D to scale the image. The first parameter is a Image class which you can easily get from `ImageIcon class`. You can use `ImageIcon` class to load your image file and then simply call getter method to get the image.
+
+    private Image getScaledImage(Image srcImg, int w, int h){
+        BufferedImage resizedImg = new BufferedImage(w, h, BufferedImage.TYPE_INT_ARGB);
+        Graphics2D g2 = resizedImg.createGraphics();
+        g2.setRenderingHint(RenderingHints.KEY_INTERPOLATION, RenderingHints.VALUE_INTERPOLATION_BILINEAR);
+        g2.drawImage(srcImg, 0, 0, w, h, null);
+        g2.dispose();
+        return resizedImg;
+    }
+
+[How to resize JLabel ImageIcon?](https://stackoverflow.com/questions/6714045/how-to-resize-jlabel-imageicon)
+
 ## FlatLaf
 
 > **FlatLaf** is a modern **open-source** cross-platform Look and Feel for Java Swing desktop applications.
