@@ -328,6 +328,16 @@ You can do this yourself by calculating the position based on the size of the sc
 
 [How can I set jFrame Location at right of Screen?](https://stackoverflow.com/questions/50498314/how-can-i-set-jframe-location-at-right-of-screen)
 
+## FlatLaf
+
+> **FlatLaf** is a modern **open-source** cross-platform Look and Feel for Java Swing desktop applications.
+
+> It looks almost flat (no shadows or gradients), clean, simple and elegant. FlatLaf comes with **Light**, **Dark**, **IntelliJ** and **Darcula** themes, scales on **HiDPI** displays and runs on Java 8 or newer.
+
+> The look is heavily inspired by **Darcula** and **IntelliJ** themes from IntelliJ IDEA 2019.2+ and uses almost the same colors and icons.
+
+[FlatLaf - Flat Look and Feel](https://www.formdev.com/flatlaf/)
+
 # INTELLIJ IDEA
 
 [How to export executable JAR from IntelliJ Project](https://www.youtube.com/watch?v=ZlyTn8PZ3Fc)
