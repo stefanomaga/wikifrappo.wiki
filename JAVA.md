@@ -436,3 +436,7 @@ Let’s have a look at the @author tag provided by javadoc and why i think you s
 > This will add an “Author” entry to the generated docs. It’s also likely to be a comma separated list of authors. Which leads to the fact that if you change the file you should probably also add your name to the tag. Sometimes there is no author tag at all and in some files the author has not been working in the company for years, although the class keeps being changed by other developers without updating the `@author` tag.
 
 [@author tags in javadoc](https://www.hodler.co/2015/10/11/author-tag-in-javadoc/)
+
+## Doc Comments
+
+[How to Write Doc Comments for the Javadoc Tool](https://www.oracle.com/au/technical-resources/articles/java/javadoc-tool.html)
