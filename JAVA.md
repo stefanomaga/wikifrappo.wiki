@@ -369,6 +369,14 @@ You can do this yourself by calculating the position based on the size of the sc
 
 [setVisible : Java Glossary](https://www.mindprod.com/jgloss/setvisible.html)
 
+## JButton Transparent
+
+    button.setOpaque(false);
+    button.setContentAreaFilled(false);
+    button.setBorderPainted(false);
+
+[Transparent JButton](https://stackoverflow.com/questions/4585867/transparent-jbutton)
+
 ## ImageIcon Load
 
 There's a much easier way to load and set an image as a frame icon:
