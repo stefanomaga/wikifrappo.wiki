@@ -341,6 +341,19 @@ You can do this yourself by calculating the position based on the size of the sc
 
 [How to close a Java Swing application from the code](https://stackoverflow.com/questions/258099/how-to-close-a-java-swing-application-from-the-code)
 
+## JFrame Rounded Corners
+
+    yourframe.setUndecorated(true);
+    yourframe.setBackground(new Color(0, 0, 0, 180));
+    yourframe.addComponentListener(new ComponentAdapter() {
+     @Override
+     public void componentResized(ComponentEvent e) {
+      setShape(new RoundRectangle2D.Double(0, 0, getWidth(), getHeight(), 80, 80));
+     }
+    });
+
+[Java rounded corners on JFrame?](https://stackoverflow.com/questions/18935558/java-rounded-corners-on-jframe)
+
 ## ImageIcon Load
 
 There's a much easier way to load and set an image as a frame icon:
