@@ -360,6 +360,15 @@ You can do this yourself by calculating the position based on the size of the sc
 
 [setting horizontal and vertical margins](https://stackoverflow.com/questions/5854005/setting-horizontal-and-vertical-margins)
 
+## setVisible
+
+> **setVisible( boolean )** controls whether a Component and its children are displayed on the screen. 
+> **setVisible( false )** hides a Component by marking it as invisible. 
+> **setVisible( true )** reveals a Component by marking it as visible. 
+> **hide()** and **show()** are now deprecated.
+
+[setVisible : Java Glossary](https://www.mindprod.com/jgloss/setvisible.html)
+
 ## ImageIcon Load
 
 There's a much easier way to load and set an image as a frame icon:
