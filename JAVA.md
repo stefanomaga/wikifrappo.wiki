@@ -44,6 +44,14 @@ Function Signature:
 
 [File renameTo() method in Java with examples](https://www.geeksforgeeks.org/file-renameto-method-in-java-with-examples/)
 
+## New File
+
+    new File("/path/directory").mkdirs();
+
+> Here "directory" is the name of the directory you want to create/exist.
+
+[How to create a directory in Java?](https://stackoverflow.com/questions/3634853/how-to-create-a-directory-in-java)
+
 ## Copy & Replace Existing
 
 You need to pass `Path` arguments as explained by the error message:
