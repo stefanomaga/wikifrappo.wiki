@@ -95,6 +95,20 @@ Checking Hard Disc Storage on Different Devices
 
 [✨How to Fix "Enter Network Credentials" Error File Sharing in Windows 11, 10, 8.1➡️ Easy Solution🔥](https://www.youtube.com/watch?v=LX_0ENANp8k)
 
+## Network Level Authentication
+
+> This guide describes how to disable **Network Level Authentication** on various versions Windows Server with or without RD Session Host Role.
+> **Windows 10 or Windows Server 2016 and Windows 8 or Windows Server 2012 without RD Session Host Role**
+> **Note:** These steps do not apply to Windows Server 2012 and 2016 with the RD Session host role.
+
+1. Open the **Control Panel**. 
+2. Ensure that the control panel is showing items by **Category**. 
+3. Click on **System and Security** and under System click on **Allow remote access**.
+4. Under the **Remote Desktop** group un-tick the checkbox **Allow connections only from computers running Remote Desktop with Network Level Authentication (recommended)**.
+5. Click **OK**.
+
+[Turning Off Network Level Authentication (NLA)](https://kb.parallels.com/en/123661)
+
 ## Rai Drive
 
 ![image](https://github.com/user-attachments/assets/e84bac68-4468-47aa-a921-6cfd071c431c)
