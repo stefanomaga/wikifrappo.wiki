@@ -52,6 +52,22 @@ Function Signature:
 
 [How to create a directory in Java?](https://stackoverflow.com/questions/3634853/how-to-create-a-directory-in-java)
 
+## Delete Directory
+
+    <!-- https://mvnrepository.com/artifact/commons-io/commons-io -->
+    <dependency>
+        <groupId>commons-io</groupId>
+        <artifactId>commons-io</artifactId>
+        <version>2.6</version>
+    </dependency>
+
+Just a one-liner.
+
+    import org.apache.commons.io.FileUtils;
+    FileUtils.deleteDirectory(new File(destination));
+
+[How to delete a folder with files using Java](https://stackoverflow.com/questions/20281835/how-to-delete-a-folder-with-files-using-java)
+
 ## Copy & Replace Existing
 
 You need to pass `Path` arguments as explained by the error message:
