@@ -18,6 +18,10 @@ Here’s how to find out info on what graphics card you have:
 
 > If you double-click the name of the card, you can view device properties, inspect the details of your driver, and identify any driver updates available.
 
+**OR**
+
+[How To Check Your Graphics Card on Windows 10](https://www.youtube.com/watch?v=ojtVLV-dtWM)
+
 ## CPU
 
 Find Your CPU in the Control Panel
