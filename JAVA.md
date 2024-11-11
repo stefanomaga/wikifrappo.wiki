@@ -56,6 +56,19 @@ You need to pass `Path` arguments as explained by the error message:
 
 [Copy file in Java and replace existing target](https://stackoverflow.com/questions/17169541/copy-file-in-java-and-replace-existing-target)
 
+## Copy & Create Direcories
+
+This is very easy with **Files.createDirectories()**.
+
+    Path source = Path.of("c:/dir/dir-x/file.ext");
+    Path target = Path.of("c:/target-dir/dir-y/target-file.ext");
+    Files.createDirectories(target.getParent());
+    Files.copy(path, target, StandardCopyOption.REPLACE_EXISTING);    
+
+> And do not worry if the directories already exist, in that case it will do nothing and keep going...
+
+[Does Files.copy(Path,Path) create directories?](https://stackoverflow.com/questions/29597454/does-files-copypath-path-create-directories)
+
 ## Properties File Load
 
 > If the file is placed under target/classes after compiling, then it is already in a directory that is part of the build path. The directory src/main/resources is the Maven default directory for such resources, and it is automatically placed to the build path by the Eclipse Maven plugin (M2E). So, there is no need to move your properties file.
