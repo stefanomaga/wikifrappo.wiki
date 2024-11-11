@@ -168,3 +168,20 @@ If that doesn’t help, then create a new user account.
 ![image](https://github.com/user-attachments/assets/fc3f0ef2-4681-4d06-9a80-38244be1dd54)
 
 ![image](https://github.com/user-attachments/assets/67ed9482-ff31-40f1-b3ce-df69848c3d51)
+
+## Disk Cleanup
+
+To delete temporary files:
+1. In the search box on the taskbar, type **disk cleanup**, and select **Disk Cleanup** from the list of results.
+2. Select the drive you want to clean up, and then select **OK**.
+3. Under **Files to delete**, select the file types to get rid of. To get a description of the file type, select it.
+4. Select **OK**.
+
+If you need to free up more space, you can also delete system files:
+1. In Disk Cleanup, select **Clean up system files**.
+2. Select the file types to get rid of. To get a description of the file type, select it.
+3. Select **OK**.
+
+> **Note:** If you notice that the Temp folder fills up quickly after running Disk Cleanup, see **Low Disk Space error due to a full Temp folder**.
+
+[Disk cleanup in Windows](https://support.microsoft.com/en-us/windows/disk-cleanup-in-windows-8a96ff42-5751-39ad-23d6-434b4d5b9a68)
