@@ -453,13 +453,21 @@ Finally, we have a placeholder to describe the purpose of the parameter.
 For generic type, there’s a slight change in the syntax:
 
     /**
-     * @param [<parameter type>] [[parameter type](https://www.baeldung.com/java-generics-type-parameter-vs-wildcard) description]
+     * @param [<parameter type>] [parameter type description]
      */
 
 The **parameter type** must be inside an angle bracket. 
 Then, we describe the type parameter.
 
 [How to Document Generic Type](https://www.baeldung.com/java-javadoc-generic-type-parameters#:~:text=2.-,%40param%20Tag,%2C%20constructors%2C%20classes%2C%20etc.&text=The%20syntax%20starts%20with%20the,a%20method%20or%20constructor%20signature.)
+
+## @returnTag
+
+> Omit @return for methods that return void and for constructors; **include it for all other methods, even if its content is entirely redundant with the method description.** 
+Having an explicit @return tag makes it easier for someone to find the return value quickly. 
+Whenever possible, supply return values for special cases (such as specifying the value returned when an out-of-bounds argument is supplied).
+
+[Javadoc @return tag comment duplication necessary?](https://stackoverflow.com/questions/10088311/javadoc-return-tag-comment-duplication-necessary)
 
 ## Doc Comments
 
