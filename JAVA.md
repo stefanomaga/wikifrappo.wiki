@@ -44,6 +44,18 @@ Function Signature:
 
 [File renameTo() method in Java with examples](https://www.geeksforgeeks.org/file-renameto-method-in-java-with-examples/)
 
+## Copy & Replace Existing
+
+You need to pass `Path` arguments as explained by the error message:
+
+    Path from = cfgFilePath.toPath(); //convert from File to Path
+    Path to = Paths.get(strTarget); //convert from String to Path
+    Files.copy(from, to, StandardCopyOption.REPLACE_EXISTING);
+
+> That assumes your `strTarget` is a valid path.
+
+[Copy file in Java and replace existing target](https://stackoverflow.com/questions/17169541/copy-file-in-java-and-replace-existing-target)
+
 ## Properties File Load
 
 > If the file is placed under target/classes after compiling, then it is already in a directory that is part of the build path. The directory src/main/resources is the Maven default directory for such resources, and it is automatically placed to the build path by the Eclipse Maven plugin (M2E). So, there is no need to move your properties file.
