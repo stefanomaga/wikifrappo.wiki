@@ -417,6 +417,61 @@ If you need to check whether the image is available, you can check if the URL re
 
 [FlatLaf - Flat Look and Feel](https://www.formdev.com/flatlaf/)
 
+# LOMBOK
+
+## @Getter and @Setter Annotations
+
+Lombok provides two accessor annotations, @Getter and @Setter. 
+We can annotate every field or simply mark the whole class with them. 
+Generated methods will be public by default. 
+However, we can change the access level to protected, package, or private. 
+Let’s see an example:
+
+    @Setter
+    @Getter
+    public class User {
+        private long id;
+        private String login;
+        private int age;
+    }
+
+We can use the delombok option from the plugin in our IDE and see the code Lombok generated:
+
+    public class User {
+        private long id;
+        private String login;
+        private int age;
+
+        public long getId() {
+            return this.id;
+        }
+
+        public String getLogin() {
+            return this.login;
+        }
+
+        public int getAge() {
+            return this.age;
+        }
+
+        public void setId(long id) {
+            this.id = id;
+        }
+
+        public void setLogin(String login) {
+            this.login = login;
+        }
+
+        public void setAge(int age) {
+            this.age = age;
+        }
+    }
+
+> As we can observe, all getters and setters were created. 
+> **Getter and setters for all fields are public because we didn’t specify the access level on any field explicitly.**
+
+[Omitting Getter or Setter in Lombok](https://www.baeldung.com/lombok-omit-getter-setter)
+
 # INTELLIJ IDEA
 
 [How to export executable JAR from IntelliJ Project](https://www.youtube.com/watch?v=ZlyTn8PZ3Fc)
