@@ -52,6 +52,17 @@ Checking Hard Disc Storage on Different Devices
 3. Click **Defragment and Optimize Drives**.
 4. Check what's listed under **Media type** for your hard drive to determine if it's a solid-state drive (SSD) or a hard disk drive (HDD).
 
+**OR**
+
+**Using Windows PowerShell**
+
+1. **Open the Windows Search bar.** Click the magnifying glass located on the left-hand side of your toolbar.
+2. **Type** `PowerShell`. Select **Windows PowerShell** from the given results.
+3. **Type** `Get-PhysicalDisk`. This will pull up a chart displaying the physical disk drives installed on your PC.
+4. **Find your drive type under "MediaType".** The **MediaType** column will read either **HDD** or **SSD** for each of your hard drives.
+
+[How to Check if a Hard Drive is an SSD or HDD on a Windows PC](https://www.wikihow.com/Check-if-a-Hard-Drive-Is-SSD-or-HDD-on-Windows)
+
 ## Manufacturer
 
 1. Open the **Start **menu by click the Windows logo in the corner of your screen, or by pressing the Windows key on your keyboard. 
