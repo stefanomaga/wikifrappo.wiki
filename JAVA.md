@@ -423,7 +423,7 @@ If you need to check whether the image is available, you can check if the URL re
 
 # JAVADOC
 
-## @author
+## @author Tag
 
 Let’s have a look at the @author tag provided by javadoc and why i think you should not use it at all.
 
@@ -436,6 +436,30 @@ Let’s have a look at the @author tag provided by javadoc and why i think you s
 > This will add an “Author” entry to the generated docs. It’s also likely to be a comma separated list of authors. Which leads to the fact that if you change the file you should probably also add your name to the tag. Sometimes there is no author tag at all and in some files the author has not been working in the company for years, although the class keeps being changed by other developers without updating the `@author` tag.
 
 [@author tags in javadoc](https://www.hodler.co/2015/10/11/author-tag-in-javadoc/)
+
+## @param Tag
+
+> The @param tag is the standard tag to document parameters and generic type parameters for public methods, **constructors**, classes, etc.
+
+A good Javadoc comment must properly describe method parameters for easy comprehension. Here’s the basic basic syntax:
+
+    /**
+     * @param [parameter name] [parameter description]
+     */
+
+> **The syntax starts with the @param tag and a placeholder for the parameter name in a method or constructor signature.** 
+Finally, we have a placeholder to describe the purpose of the parameter.
+
+For generic type, there’s a slight change in the syntax:
+
+    /**
+     * @param [<parameter type>] [[parameter type](https://www.baeldung.com/java-generics-type-parameter-vs-wildcard) description]
+     */
+
+The **parameter type** must be inside an angle bracket. 
+Then, we describe the type parameter.
+
+[How to Document Generic Type](https://www.baeldung.com/java-javadoc-generic-type-parameters#:~:text=2.-,%40param%20Tag,%2C%20constructors%2C%20classes%2C%20etc.&text=The%20syntax%20starts%20with%20the,a%20method%20or%20constructor%20signature.)
 
 ## Doc Comments
 
