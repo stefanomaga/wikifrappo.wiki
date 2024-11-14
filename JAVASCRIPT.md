@@ -11,6 +11,26 @@ To create one, follow these steps:
 ### Subfolder
 > Within the `Components` folder, create a new subfolder named `NavBar`. This folder will contain all files related to your navigation menu.
 
+### Components
+Within the `NavBar` folder, create the following files:
+1. **NavBar.css** Create a file named `NavBar.css` that will contain the style rules for the navigation menu.
+2. **NavLinks.js** Create a file named `NavLinks.js` and import the `NavBar.css` file into it. For now, this component will be a stateless function component that returns a list of menu items. 
+3. **DesktopNavigation.js** Create a new file named DesktopNavigation.js. This file will also be a stateless function component with the following content:
+ 
+     `const DesktopNavigation = () =>{ return() }`
+
+In the return block of this component, add an element to render the text “Logo” to the browser. This will serve as the app’s logo. If you have an image, use the `<img>` tag instead of the `<h2>` tag used below:
+
+     `<h2 className="logo">Logo</h2>`
+
+Render the `NavLinks` component you imported, then wrap everything in a `<nav>` tag with a class name of `DesktopNavigation`. The final code for the `DesktopNavigation` component should look like this:
+ 
+    `const DesktopNavigation = () =>{ return( <nav className="DesktopNavigation"> <h2 className="logo">Logo</h2> <NavLinks /> </nav> ) }`
+
+4. **NavBar.js** Create a new file named `NavBar.js`, then import and render the `DesktopNavigation` component within it as follows:
+
+    `const NavBar = () => { return() }`
+
 ### Close Icon (Mobile Navigation)
 
 Add a "Close" Icon to MobileNavigation
