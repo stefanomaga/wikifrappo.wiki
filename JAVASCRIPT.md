@@ -31,6 +31,53 @@ Render the `NavLinks` component you imported, then wrap everything in a `<nav>` 
 
     `const NavBar = () => { return() }`
 
+### Style 
+Before applying style rules to the navigation menu, locate the `index.css` file in the file tree and paste the following code into it:
+
+    /*Index.css*/
+    *{
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+    /* This ensures that default browser styling doesn't affect your app
+
+Then, copy the code below and paste it into your `NavBar.css` file, or apply your own custom styling.
+
+    /*NavBar.css*/
+    nav{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        background: aqua;
+        padding: 30px 50px 30px 50px;
+    }
+    .NavLinks{
+        height: 15vh;
+    }
+    nav ul{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+    nav ul li{
+        list-style-type: none;
+        display: inline-block;
+        padding: 10px 20px;
+    }
+    nav ul li a{
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+    }
+    nav ul li a:hover{
+        color: white;
+        transition: .3s;
+    }
+    /*You can style yours differently
+
+> Check your browser to ensure that the specified styles have been applied. 
+
 ### Render
 In the `NavBar` component, import and render the `MobileNavigation` component as shown below:
 
