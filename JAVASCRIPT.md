@@ -140,7 +140,7 @@ A hamburger icon is a more conventional way to represent a navigation menu on mo
 
 7. Lastly, render the `Hamburger` variable within the `MobileNavigation` component. 
 
-### Close Icon (Mobile Navigation)
+### Close Icon
 
 Add a "Close" Icon to MobileNavigation
 In mobile view, users need an icon to click on to hide the menu items displayed by the hamburger icon. 
@@ -188,5 +188,21 @@ For clarity, your **MobileNavigation** component should look like this:
         )
     }
     export default MobileNavigation;
+
+### Tidying Up
+The project is almost complete, but there's one issue: the navigation menu doesn't close when you select any of its items. To fix that, follow these steps:
+1. In the `MobileNavigation` component, within the `Close` variable, define a function called `closeMenu`. This function will set the state value to `false` when called:
+
+     `const closeMenu = () => setclick(false);`
+
+2. Since the mobile navigation menu will disappear when the state’s value is `false`, you need a way to trigger the `closeMenu` function when a menu item is selected. You can achieve this by passing props to the `NavLinks` component as follows:
+
+     `{click && <NavLinks isClicked={true} closeMenu={closeMenu}/>}`
+
+3. Go to the NavLinks component and receive the props:
+
+     `const NavLinks = ({isClicked, closeMenu}) => { return ( <nav className="NavLinks"> <nav/> )`
+
+4. Then, attach an `onClick` event to each of the list items, passing in both the `isClicked` and `closeMenu` props. 
 
 [How to Build a Hamburger Menu in React](https://kenudeh.hashnode.dev/how-to-build-a-responsive-navigation-menu-with-react)
