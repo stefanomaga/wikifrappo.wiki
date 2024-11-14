@@ -52,6 +52,30 @@ In the `NavBar` component, import and render the `MobileNavigation` component as
 
 > Ideally, you should render only one of `DesktopNavigation` or `MobileNavigation` based on the user's screen size, not both at once. You’ll address this issue with CSS in the next step.
 
+### Responsive
+Currently, the `MobileNavigation` component is hidden. You want to ensure it is visible on mobile devices while hiding the `DesktopNavigation` component. To achieve this, update the `NavBar.css` file with the following media query:
+ 
+    /*NavBar.css*/
+    @media (max-width: 768px){
+        .DesktopNavigation{
+            display: none;
+        }
+        .MobileNavigation{
+            display: flex;
+            align-items: center;
+            height: 15vh;
+            background-color: red;
+        }
+        .NavLinks{
+           background-color: red; 
+        }
+    }
+    /*the height property within this media query should be equal to the height
+     of the NavLinks classname
+
+> Resize your browser to confirm that the media query is active. 
+> You can verify this by checking if the background color changes at the specified breakpoint of 768px.
+
 ### Hamburger Icon
 A hamburger icon is a more conventional way to represent a navigation menu on mobile devices. To implement this functionality using the react-icons package you installed earlier, do the following:
 
