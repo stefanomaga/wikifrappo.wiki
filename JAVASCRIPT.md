@@ -31,6 +31,27 @@ Render the `NavLinks` component you imported, then wrap everything in a `<nav>` 
 
     `const NavBar = () => { return() }`
 
+### Render
+In the `NavBar` component, import and render the `MobileNavigation` component as shown below:
+
+    //NavBar.js
+    import DesktopNavigation from './DesktopNavigation';
+    import MobileNavigation from './MobileNavigation';
+
+    const NavBar = () => {
+        return(
+            <div>
+                <DesktopNavigation />
+                <MobileNavigation />
+            </div>
+        )
+    }
+    export default NavBar;
+
+> Since `MobileNavigation` and `DesktopNavigation` are identical components, you should now see duplicate navigation menus in the browser.
+
+> Ideally, you should render only one of `DesktopNavigation` or `MobileNavigation` based on the user's screen size, not both at once. You’ll address this issue with CSS in the next step.
+
 ### Hamburger Icon
 A hamburger icon is a more conventional way to represent a navigation menu on mobile devices. To implement this functionality using the react-icons package you installed earlier, do the following:
 
