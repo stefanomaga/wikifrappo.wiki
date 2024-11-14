@@ -109,6 +109,10 @@ Checking Hard Disc Storage on Different Devices
 
 [Turning Off Network Level Authentication (NLA)](https://kb.parallels.com/en/123661)
 
+## Shared Folder - Security Policies
+
+[(Solved) You Can't Access This Shared Folder Because Your Organization's Security Policies Block Unauthenticated Guest Access.](https://www.youtube.com/watch?v=vyatMj1Z2NQ)
+
 ## Rai Drive
 
 ![image](https://github.com/user-attachments/assets/e84bac68-4468-47aa-a921-6cfd071c431c)
