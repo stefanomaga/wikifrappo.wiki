@@ -1,9 +1,20 @@
 # REACT
 
-## Close Icon (Mobile Navigation)
+## Hamburger Menu
+
+### Parent Folder
+You need a parent folder to hold all the components of your project, not just the navigation menu. 
+To create one, follow these steps:
+1. Locate the `src` folder in the file tree.
+2. Create a new folder within the `src` folder and name it `Components`.
+
+### Subfolder
+> Within the `Components` folder, create a new subfolder named `NavBar`. This folder will contain all files related to your navigation menu.
+
+### Close Icon (Mobile Navigation)
 
 Add a "Close" Icon to MobileNavigation
-> In mobile view, users need an icon to click on to hide the menu items displayed by the hamburger icon. 
+In mobile view, users need an icon to click on to hide the menu items displayed by the hamburger icon. 
 To implement this, follow these steps:
 1. Revisit the **react-icons** website.
 2. Search for the term "close."
