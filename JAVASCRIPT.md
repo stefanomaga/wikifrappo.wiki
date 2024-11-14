@@ -31,6 +31,23 @@ Render the `NavLinks` component you imported, then wrap everything in a `<nav>` 
 
     `const NavBar = () => { return() }`
 
+### Hamburger Icon
+A hamburger icon is a more conventional way to represent a navigation menu on mobile devices. To implement this functionality using the react-icons package you installed earlier, do the following:
+
+1. Visit the **React Icons** website.
+2. Search for "menu" in the search bar.
+3. Browse the search results to find a hamburger icon you like.
+4. Click on the icon to copy its name to your clipboard.
+5. Open your `MobileNavigation` component and import the icon using the following syntax:
+
+     `import {MdOutlineMenu} from 'react-icons/md'`
+
+6. Create a variable named `Hamburger` and embed the imported icon within it. Assign a class name of `HamburgerMenu` to the icon, and specify values for its `size` and `color` as follows:
+ 
+    `const Hamburger = <MdOutlineMenu className="HamburgerMenu" size="30px" color="black"/>`
+
+7. Lastly, render the `Hamburger` variable within the `MobileNavigation` component. 
+
 ### Close Icon (Mobile Navigation)
 
 Add a "Close" Icon to MobileNavigation
