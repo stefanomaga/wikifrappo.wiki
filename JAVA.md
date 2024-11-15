@@ -16,6 +16,18 @@ Run jar file in command prompt
 
 [Launch4j Executable Wrapper](https://sourceforge.net/projects/launch4j/)
 
+# STRING
+
+## Replace All
+
+Use the `String.replaceAll()` method.
+
+    String newUrlString = urlString.replaceAll(" ", "%20");
+
+> Beware though that the first parameter is a regex expression, so if you want to split with a . (or any special regex char for that matter) you would have to do this \.
+
+[how to replace space with %20 in java](https://stackoverflow.com/questions/31610444/how-to-replace-space-with-20-in-java)
+
 # FILE
 
 ## List Files
