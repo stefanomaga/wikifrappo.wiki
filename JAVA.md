@@ -593,3 +593,37 @@ Whenever possible, supply return values for special cases (such as specifying th
 ## Doc Comments
 
 [How to Write Doc Comments for the Javadoc Tool](https://www.oracle.com/au/technical-resources/articles/java/javadoc-tool.html)
+
+# SYNOLOGY
+
+## DSM4J
+
+**How to use it** add the maven repository to your pom.xml
+
+        <dependency>
+            <groupId>com.github.ccenyo</groupId>
+            <artifactId>DSM4J</artifactId>
+            <version>1.2.1</version>
+        </dependency>
+
+##Basic usage
+
+    DsmAuth auth = DsmAuth.fromResource("env.properties");
+    DsmFileStationClient client = DsmFileStationClient.login(auth);
+    
+    //get the list of all folders in a ROOT_FOLDER = /homes
+    Response<DsmListFolderResponse> response = client.ls(ROOT_HOME).call();
+
+    //Files
+    response.getData().getFiles();
+you can create an auth object in different ways
+
+    DsmAuth auth = DsmAuth.fromResource("env.properties");
+or
+
+    DsmAuth dsmAuth = DsmAuth.fromFile(file);
+or
+
+    DsmAuth dsmAuth = DsmAuth.of(host, port, username, password);
+
+[DSM4J](https://github.com/ccenyo/DSM4J)
