@@ -630,6 +630,30 @@ Second approach is to add this standard `log4j.properties` (taken from the above
 
 [No appenders could be found for logger(log4j)?](https://stackoverflow.com/questions/12532339/no-appenders-could-be-found-for-loggerlog4j?page=1&tab=scoredesc#tab-top)
 
+## SLF4J
+
+> I had the same issue with WebSphere 6.1. As Ceki pointed out, there were tons of jars that WebSphere was using and one of them was pointing to an older version of slf4j.
+
+> The No-Op fallback happens only with slf4j 1.6+ so anything older than that will throw an exception and halts your deployment.
+
+> There is a documentation in **SLf4J site** which resolves this. 
+> I followed that and added `slf4j-simple-1.6.1.jar` to my application along with `slf4j-api-1.6.1.jar` which I already had.
+
+> If you use Maven, add the following dependencies in your pom.xml file, with `${slf4j.version}` being **the latest version of slf4j**
+
+    <dependency>
+        <groupId>org.slf4j</groupId>
+        <artifactId>slf4j-api</artifactId>
+        <version>${slf4j.version}</version>
+    </dependency>
+    <dependency>
+         <groupId>org.slf4j</groupId>
+       <artifactId>slf4j-simple</artifactId>
+        <version>${slf4j.version}</version>
+    </dependency>
+
+[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder"](https://stackoverflow.com/questions/7421612/slf4j-failed-to-load-class-org-slf4j-impl-staticloggerbinder)
+
 # SYNOLOGY
 
 ## DSM4J
