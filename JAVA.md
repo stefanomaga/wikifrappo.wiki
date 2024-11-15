@@ -594,6 +594,30 @@ Whenever possible, supply return values for special cases (such as specifying th
 
 [How to Write Doc Comments for the Javadoc Tool](https://www.oracle.com/au/technical-resources/articles/java/javadoc-tool.html)
 
+# LOG
+
+## Log4J
+
+> Just to get you going you have two simple approaches you can take.
+
+First one is to just add this line to your main method:
+
+    `BasicConfigurator.configure();`
+
+Second approach is to add this standard `log4j.properties` (taken from the above mentioned guide) file to your classpath:
+
+    # Set root logger level to DEBUG and its only appender to A1.
+    log4j.rootLogger=DEBUG, A1
+
+    # A1 is set to be a ConsoleAppender.
+    log4j.appender.A1=org.apache.log4j.ConsoleAppender
+
+    # A1 uses PatternLayout.
+    log4j.appender.A1.layout=org.apache.log4j.PatternLayout
+    log4j.appender.A1.layout.ConversionPattern=%-4r [%t] %-5p %c %x - %m%n
+
+[No appenders could be found for logger(log4j)?](https://stackoverflow.com/questions/12532339/no-appenders-could-be-found-for-loggerlog4j?page=1&tab=scoredesc#tab-top)
+
 # SYNOLOGY
 
 ## DSM4J
