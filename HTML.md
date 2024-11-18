@@ -82,6 +82,14 @@ A paragraph is marked up as follows:
 
 [Titles, Subtitles and Paragraphs: HTML h1 Tags and P](https://nestify.io/blog/titles-subtitles-paragraphs-html-h1-tags-p/)
 
+### Strong
+
+Define important text in a document:
+
+    <strong>This text is important!</strong>
+
+[HTML strong Tag](https://www.w3schools.com/tags/tag_strong.asp)
+
 ## Space (%20)
 > The 20 in hexadecimal numbering system is 32 in decimal. 
 > 32 is the character code for a space. 
