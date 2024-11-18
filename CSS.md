@@ -56,3 +56,11 @@ You could achieve your desired result by setting the `margin-bottom` for the tit
     ```
 
 [Adjust spacing between title and subtitle of html_document output from Rmarkdown](https://stackoverflow.com/questions/76964448/adjust-spacing-between-title-and-subtitle-of-html-document-output-from-rmarkdown)
+
+## Remove Bold from Headline
+
+The heading looks bold because of its large size. If you have applied bold or want to change behaviour, you can do:
+
+    h1 { font-weight: normal; }
+
+[How can I remove the bold from a headline?](https://stackoverflow.com/questions/8079070/how-can-i-remove-the-bold-from-a-headline)
