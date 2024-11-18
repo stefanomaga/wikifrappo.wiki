@@ -571,7 +571,13 @@ We can use the delombok option from the plugin in our IDE and see the code Lombo
 
 # INTELLIJ IDEA
 
+## Export JAR
+
 [How to export executable JAR from IntelliJ Project](https://www.youtube.com/watch?v=ZlyTn8PZ3Fc)
+
+## Install & Run Tomcat
+
+[How to Install Tomcat in IntelliJ IDEA & Run JSP Project](https://www.youtube.com/watch?v=Tf-xyLBW9nI)
 
 # JAVADOC
 
