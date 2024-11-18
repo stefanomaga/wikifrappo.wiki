@@ -256,6 +256,43 @@ The project is almost complete, but there's one issue: the navigation menu doesn
 
 [How to Build a Hamburger Menu in React](https://kenudeh.hashnode.dev/how-to-build-a-responsive-navigation-menu-with-react)
 
+## Route Link
+
+App.js
+
+    import React, {useEffect, useState, Component} from 'react';
+    import './App.css';
+    import {NewUserInfo} from './components/NewUserInfo';
+    import {Login} from './components/Login';
+    import {Register} from './components/Register';
+    import {Container} from "semantic-ui-react";
+    import {BrowserRouter, Route, Switch} from 'react-router-dom';
+    import Homepage from './components/Homepage';
+    import Tabs from './components/Tabs';
+    //import Header from './components/Header';
+    import Journal from './components/Journal';
+    import Survey from './components/Survey';
+    import Profile from './components/Profile';
+
+
+    function App(){
+        return (
+          <div>
+            <Switch>
+              <Route exact path="/" component={Login}/>
+              <Route path="/register" component={Register}/>
+              <Route path="/homepage" component={Homepage}/>
+              <Route path="/profile" component={Profile}/>
+            </Switch>
+          </div>
+
+        );
+    }
+
+    export default App;
+
+[How do I link routes in React with react-router-dom dynamically using button?](https://stackoverflow.com/questions/61965908/how-do-i-link-routes-in-react-with-react-router-dom-dynamically-using-button)
+
 ## Font
 
 ### Fonts: unplugin
