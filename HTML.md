@@ -40,7 +40,7 @@ A paragraph is marked up as follows:
 
 [HTML p Tag](https://www.w3schools.com/tags/tag_p.asp)
 
-### Page Title
+### Page Title & Page Subtitles
 
 **h1 Tag – HTML Page Title**
 > The H1 tag is used to determine the **title** of the page. 
@@ -57,6 +57,28 @@ A paragraph is marked up as follows:
 * Because it is a text tag, it supports CSS formatting of font, text block, background, box model, positioning, border, and layout properties.
 * It should be placed at the beginning of the text. It does not make sense to use this tag in the middle of the text
 * You can use the **H1 tag** Checker By Sitechecker to ensure correct markup.
+
+**h2 to h6 Tags – Page Subtitles**
+> The tag h2 to h6 complements the list of tags used for titles. 
+> As these tags are sorted by levels it is correct to state that h2 should be used in a text more important than the h3 text and so on.
+
+> It is not necessary to make use of all 6 levels, except when the text is classified in many sections, thus requiring a very rigid documentation. 
+> Usually h1, h2 and h3 are used for most texts found on the web.
+
+**Example:**
+
+    <h2> Level 2 text title </ h2>
+    <h3> Text title level 3 </ h3>
+    <h2> Text title level 4 </ h2>
+    <h5> Text title level 5 </ h5>
+    <h6> Text title level 6 </ h6>
+
+**Considerations**
+
+* The standard behavior of tags h2 to h6 is bold and the size of the font varies by level, with h2 being larger and h6 being smaller
+* These tags can be used more than once on the page, but without excess
+* Because it is a text tag, it supports CSS formatting of font, text block, background, box model, positioning, border, and layout properties.
+* It makes no sense to use h3 without using h2, conceptually we will only use h3 after using h1 and h2.
 
 [Titles, Subtitles and Paragraphs: HTML h1 Tags and P](https://nestify.io/blog/titles-subtitles-paragraphs-html-h1-tags-p/)
 
