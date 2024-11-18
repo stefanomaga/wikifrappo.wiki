@@ -263,3 +263,24 @@ The project is almost complete, but there's one issue: the navigation menu doesn
 4. Then, attach an `onClick` event to each of the list items, passing in both the `isClicked` and `closeMenu` props. 
 
 [How to Build a Hamburger Menu in React](https://kenudeh.hashnode.dev/how-to-build-a-responsive-navigation-menu-with-react)
+
+## Inline Styles
+
+**Inline Styles and External Stylesheets**
+React allows developers to use inline styles, which are written as a js object and passed directly to the style attribute of an element. 
+When setting font sizes using inline styles, it's important to assign the size using a 'string value' syntax within the js object. 
+Here’s how you can set the font size using inline styles:
+
+    import React from "react";
+
+    function App() {
+      const textStyle = {
+        fontSize: "16px", // '16px' is a string value assigned to fontSize
+      };
+
+      return <div style={textStyle}>Hello, world!</div>;
+    }
+
+    export default App;
+
+[The Ultimate Guide To Font Sizes In React: Everything You Need To Know](https://www.dhiwise.com/post/ultimate-guide-to-font-sizes-in-react-all-you-need-to-know)
