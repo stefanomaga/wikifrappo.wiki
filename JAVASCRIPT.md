@@ -1,5 +1,11 @@
 # REACT
 
+## NPM
+
+### Error [\AppData\Roaming\npm]
+
+[npm ERR! \AppData\Roaming\npm FIX!](https://www.youtube.com/watch?v=6Abui6Js2zc)
+
 ## Hamburger Menu
 
 ### Parent Folder
