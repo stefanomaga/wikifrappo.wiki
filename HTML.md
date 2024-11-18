@@ -18,6 +18,20 @@ A clickable button is marked up as follows:
 
 [HTML button Tag](https://www.w3schools.com/tags/tag_button.asp)
 
+## Input
+
+An HTML form with three input fields; two text fields and one submit button:
+
+    <form action="/action_page.php">
+      <label for="fname">First name:</label>
+      <input type="text" id="fname" name="fname"><br><br>
+      <label for="lname">Last name:</label>
+      <input type="text" id="lname" name="lname"><br><br>
+      <input type="submit" value="Submit">
+    </form>
+
+[HTML input Tag](https://www.w3schools.com/tags/tag_input.asp)
+
 ## Space (%20)
 > The 20 in hexadecimal numbering system is 32 in decimal. 
 > 32 is the character code for a space. 
