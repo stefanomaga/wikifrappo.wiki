@@ -6,6 +6,34 @@
 
 [npm ERR! \AppData\Roaming\npm FIX!](https://www.youtube.com/watch?v=6Abui6Js2zc)
 
+### Fonts: unplugin
+
+**Install**
+
+    npm i --save-dev unplugin-fonts # pnpm add -D unplugin-fonts
+
+[unplugin-fonts](https://www.npmjs.com/package/unplugin-fonts)
+
+## Plugin
+
+### vitejs
+
+> Cannot find module '@vitejs/plugin-react' or its corresponding type
+
+The question itself is hinting what the issue is. 
+You need to install '@vitejs/plugin-react'. 
+For some reason it doesn't get included when you create a vite project.
+
+If you're using yarn
+
+    yarn add @vitejs/plugin-react
+
+if you're using npm
+
+    npm i -S @vitejs/plugin-react 
+
+[Cannot find module '@vitejs/plugin-react' or its corresponding type](https://stackoverflow.com/questions/71286740/cannot-find-module-vitejs-plugin-react-or-its-corresponding-type)
+
 ## React App
 
 > Create React App is a command line utility that generates React projects for you. It’s a convenient tool because it also offers commands to build and optimize your project for production. It uses webpack under the covers to build everything.
