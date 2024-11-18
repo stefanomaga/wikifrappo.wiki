@@ -583,6 +583,17 @@ We can use the delombok option from the plugin in our IDE and see the code Lombo
 
 [Setup your first Spring Boot Application in IntelliJ Community #springframework #java](https://www.youtube.com/watch?v=QHIxkaMnYnQ)
 
+## spring-boot-starter-tomcat
+
+Deleting provided scope of spring-boot-starter-tomcat dependency helps me.
+
+    <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-tomcat</artifactId>
+    </dependency>
+
+[IntelliJ Process finished with exit code 0 when spring-boot run](https://stackoverflow.com/questions/32758996/intellij-process-finished-with-exit-code-0-when-spring-boot-run)
+
 # JAVADOC
 
 ## @author Tag
