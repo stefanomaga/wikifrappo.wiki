@@ -256,9 +256,9 @@ The project is almost complete, but there's one issue: the navigation menu doesn
 
 [How to Build a Hamburger Menu in React](https://kenudeh.hashnode.dev/how-to-build-a-responsive-navigation-menu-with-react)
 
-## Link
+## Route Link
 
-### Route Link
+### Switch
 
 App.js
 
@@ -294,6 +294,40 @@ App.js
     export default App;
 
 [How do I link routes in React with react-router-dom dynamically using button?](https://stackoverflow.com/questions/61965908/how-do-i-link-routes-in-react-with-react-router-dom-dynamically-using-button)
+
+### Routes
+
+> Well the thing was, that I was following a guide for the older react-router-dom;
+
+> In order to fix that, I just read the new docs for react-router-dom@6;
+
+There is no `<Switch>` now, instead you wrap your APP in just like this:
+
+    ReactDOM.render(
+      <Router>
+        <App />
+      </Router>,
+      document.getElementById("root")
+    ); 
+
+> Then in the App component, you wrap your content in `<Routes>` and for every different path we use `<Route> </Route>` or just `<Route />`, depends on your project.
+
+Theres my example, just to be more clear:
+
+    function App() {
+      return (
+        <div>
+        <MainNavigation/>
+          <Routes>
+            <Route path="/" element={<AllMeetups />}></Route>
+            <Route path="/new-meetups" element={<NewMeetups />}></Route>
+            <Route path="/favorites" element={<Favorites />}></Route>
+          </Routes>
+        </div>
+      );
+    }
+
+['Routes' is not defined react/jsx-no-undef](https://stackoverflow.com/questions/70183636/routes-is-not-defined-react-jsx-no-undef)
 
 ### Linking Button
 
