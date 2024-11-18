@@ -1,5 +1,13 @@
 # ASCII
 
+## Tag Img
+
+How to insert an image:
+
+    <img src="img_girl.jpg" alt="Girl in a jacket" width="500" height="600">
+
+[HTML <img> Tag](https://www.w3schools.com/tags/tag_img.asp)
+
 ## Space (%20)
 > The 20 in hexadecimal numbering system is 32 in decimal. 
 > 32 is the character code for a space. 
