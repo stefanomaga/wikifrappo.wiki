@@ -6,6 +6,29 @@
 
 [npm ERR! \AppData\Roaming\npm FIX!](https://www.youtube.com/watch?v=6Abui6Js2zc)
 
+## React App
+
+> Create React App is a command line utility that generates React projects for you. It’s a convenient tool because it also offers commands to build and optimize your project for production. It uses webpack under the covers to build everything.
+
+Create a new project in the `jugtours` directory with `npx`.
+
+    npx create-react-app@5 app
+
+After the app creation process completes, navigate into the `app` directory and install **Bootstrap**, cookie support for React, React Router, and **Reactstrap**.
+
+    cd app
+    npm i bootstrap@5 react-cookie@4 react-router-dom@6 reactstrap@9
+
+> You’ll use Bootstrap’s CSS and Reactstrap’s components to make the UI look better, especially on mobile phones. 
+> If you’d like to learn more about Reactstrap, see **reactstrap.github.io**. 
+> It has extensive documentation on Reactstrap’s various components and their use.
+
+Add Bootstrap’s CSS file as an import in `app/src/index.js`.
+
+    import 'bootstrap/dist/css/bootstrap.min.css';
+
+[Use React and Spring Boot to Build a Simple CRUD App](https://developer.okta.com/blog/2022/06/17/simple-crud-react-and-spring-boot#create-a-react-ui-with-create-react-app)
+
 ## Hamburger Menu
 
 ### Parent Folder
