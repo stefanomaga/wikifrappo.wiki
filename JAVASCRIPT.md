@@ -256,7 +256,9 @@ The project is almost complete, but there's one issue: the navigation menu doesn
 
 [How to Build a Hamburger Menu in React](https://kenudeh.hashnode.dev/how-to-build-a-responsive-navigation-menu-with-react)
 
-## Route Link
+## Link
+
+### Route Link
 
 App.js
 
@@ -292,6 +294,80 @@ App.js
     export default App;
 
 [How do I link routes in React with react-router-dom dynamically using button?](https://stackoverflow.com/questions/61965908/how-do-i-link-routes-in-react-with-react-router-dom-dynamically-using-button)
+
+### Linking Button
+
+Below example can fix all your issues:
+* React Router Navigation
+* Browser Refresh Issue.
+* Browser Back Button Issue.
+
+> Please make sure you have installed `react-router-dom`
+
+> If not installed. Use this command to install `npm i react-router-dom`
+
+**index.js**
+
+    import React from "react";
+    import ReactDOM from "react-dom";
+    import { BrowserRouter, Route, Switch } from "react-router-dom";
+
+    import Page1 from "./Page1";
+    import Page2 from "./Page2";
+
+     const rootElement = document.getElementById("root");
+     ReactDOM.render(
+       <BrowserRouter>
+        <Switch>
+         <Route exact path="/" component={Page1} />
+         <Route path="/page2" component={Page2} />
+       </Switch>
+       </BrowserRouter>,
+       rootElement
+     );
+
+**Page1.js**
+
+    import React from "react";
+    import {Link } from "react-router-dom";
+
+     function Page1() {
+
+         return (
+           <div>
+             <p>
+               This is the first page.
+               <br />
+               Click on the button below.
+             </p>
+             <Link to="/page2"><button>
+               Go to Page 2 
+             </button>
+             </Link>
+           </div>
+         );
+
+     }
+
+     export default Page1;
+
+**Page2.js**
+
+    import React from "react";
+
+    function Page2() {
+
+         return (
+           <div>
+             <p>This is the second page.</p>
+           </div>
+         );
+
+     }
+
+     export default Page2;
+
+[Linking button to another page](https://stackoverflow.com/questions/44387318/linking-button-to-another-page)
 
 ## Font
 
