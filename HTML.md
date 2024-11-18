@@ -1,12 +1,22 @@
 # ASCII
 
-## Tag Img
+## Tag 
+
+### Img
 
 How to insert an image:
 
     <img src="img_girl.jpg" alt="Girl in a jacket" width="500" height="600">
 
-[HTML <img> Tag](https://www.w3schools.com/tags/tag_img.asp)
+[HTML img Tag](https://www.w3schools.com/tags/tag_img.asp)
+
+### Button
+
+A clickable button is marked up as follows:
+
+    <button type="button">Click Me!</button>
+
+[HTML button Tag](https://www.w3schools.com/tags/tag_button.asp)
 
 ## Space (%20)
 > The 20 in hexadecimal numbering system is 32 in decimal. 
