@@ -295,6 +295,16 @@ App.js
 
 [How do I link routes in React with react-router-dom dynamically using button?](https://stackoverflow.com/questions/61965908/how-do-i-link-routes-in-react-with-react-router-dom-dynamically-using-button)
 
+### Switch DEPRECATED
+
+> In React Router version 5 and earlier, the `<Switch>` component **was used to wrap all routes in your React application**. In React Router version 6, the `<Switch>` component **has been deprecated and replaced** with the `<Routes>` component.
+
+> The `<Routes>` component in React Router v6 provides a more declarative and flexible approach to routing compared to the deprecated `<Switch>` component.
+
+> So, if you have recently upgraded to React Router v6 (or a newer version) and are still trying to use the deprecated `<Switch>` component, you will encounter the “‘Switch’ is not exported from ‘react-router-dom'” error.
+
+[How To Fix “Switch is not exported from ‘react-router-dom’ in React” Error](https://kinsta.com/knowledgebase/attempted-import-error-switch-is-not-exported-from-react-router-dom/)
+
 ### Routes
 
 > Well the thing was, that I was following a guide for the older react-router-dom;
