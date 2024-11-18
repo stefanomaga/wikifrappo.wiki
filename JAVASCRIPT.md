@@ -399,3 +399,82 @@ Here’s how you can set the font size using inline styles:
     export default App;
 
 [The Ultimate Guide To Font Sizes In React: Everything You Need To Know](https://www.dhiwise.com/post/ultimate-guide-to-font-sizes-in-react-all-you-need-to-know)
+
+### non.geist
+
+**Installation**
+ 
+    npm i non.geist
+
+    yarn add non.geist
+
+    pnpm i non.geist
+
+    bun add non.geist
+
+**Usage**
+> The default import provides **variable fonts**.
+
+In your entry .js(x) or .ts(x) file, you can import like so:
+
+    import 'non.geist'
+
+    // For Geist Mono
+    import 'non.geist/mono'
+
+then,
+
+    body {
+      font-family: 'Geist Variable';
+
+      /* For Geist Mono */
+      font-family: 'Geist Mono Variable';
+    }
+
+or do it in CSS directly
+
+    @import url('non.geist');
+
+    body {
+      font-family: 'Geist Variable';
+    }
+    /* For Geist Mono */
+
+    @import url('non.geist/mono');
+    font-family: 'Geist Mono Variable';
+
+Variable fonts all the way, but if you need Geist sans individual weights:
+
+    import 'non.geist/font-faces/Geist-Black.css'
+    import 'non.geist/font-faces/Geist-Bold.css'
+    import 'non.geist/font-faces/Geist-Light.css'
+    import 'non.geist/font-faces/Geist-Medium.css'
+    import 'non.geist/font-faces/Geist-Regular.css'
+    import 'non.geist/font-faces/Geist-SemiBold.css'
+    import 'non.geist/font-faces/Geist-Thin.css'
+    import 'non.geist/font-faces/Geist-UltraBlack.css'
+    import 'non.geist/font-faces/Geist-UltraLight.css'
+
+For Geist Mono:
+
+    import 'non.geist/font-faces/GeistMono-Black.css'
+    import 'non.geist/font-faces/GeistMono-Bold.css'
+    import 'non.geist/font-faces/GeistMono-Light.css'
+    import 'non.geist/font-faces/GeistMono-Medium.css'
+    import 'non.geist/font-faces/GeistMono-Regular.css'
+    import 'non.geist/font-faces/GeistMono-SemiBold.css'
+    import 'non.geist/font-faces/GeistMono-Thin.css'
+    import 'non.geist/font-faces/GeistMono-UltraBlack.css'
+    import 'non.geist/font-faces/Geist-MonoUltraLight.css'
+
+`font-family` values for individual weights:
+
+    @import url('non.geist/font-faces/Geist-Bold.css');
+
+    font-family: 'Geist-Bold';
+    /* Geist Mono */
+    @import url('non.geist/font-faces/GeistMono-Bold.css');
+
+    font-family: 'GeistMono-Bold';
+
+[non.geist](https://www.npmjs.com/package/non.geist)
