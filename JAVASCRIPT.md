@@ -339,6 +339,19 @@ Theres my example, just to be more clear:
 
 ['Routes' is not defined react/jsx-no-undef](https://stackoverflow.com/questions/70183636/routes-is-not-defined-react-jsx-no-undef)
 
+### Underline
+
+I see you're using inline styles. 
+`textDecoration: 'none'` is used in child, where in fact it should be used inside `<Link>` as such:
+
+    <Link to="first" style={{ textDecoration: 'none' }}>
+      <MenuItem style={{ paddingLeft: 13 }}>Team 1</MenuItem>
+    </Link>
+
+> `<Link>` will essentially return a standard `<a>` tag, which is why we apply `textDecoration` rule there.
+
+[How to get rid of underline for Link component of React Router?](https://stackoverflow.com/questions/37669391/how-to-get-rid-of-underline-for-link-component-of-react-router#:~:text=You%20can%20add%20style%3D%7B%7B,color%3A%20)
+
 ### Linking Button
 
 Below example can fix all your issues:
