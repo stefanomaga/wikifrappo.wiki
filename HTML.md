@@ -32,6 +32,14 @@ An HTML form with three input fields; two text fields and one submit button:
 
 [HTML input Tag](https://www.w3schools.com/tags/tag_input.asp)
 
+## Paragraph
+
+A paragraph is marked up as follows:
+
+    <p>This is some text in a paragraph.</p>
+
+[HTML p Tag](https://www.w3schools.com/tags/tag_p.asp)
+
 ## Space (%20)
 > The 20 in hexadecimal numbering system is 32 in decimal. 
 > 32 is the character code for a space. 
