@@ -1,3 +1,28 @@
+# COMMAND LINE
+
+## Force
+
+Just do:
+
+    git push origin <your_branch_name> --force
+
+or if you have a specific repo:
+
+    git push https://git.... --force
+
+> This will delete your previous commit(s) and push your current one.
+
+> It may not be proper, but if anyone stumbles upon this page, thought they might want a simple solution...
+
+**Short flag**
+Also note that `-f` is short for `--force`, so
+
+    git push origin <your_branch_name> -f
+
+will also work.
+
+[How do I properly force a Git push?](https://stackoverflow.com/questions/5509543/how-do-i-properly-force-a-git-push)
+
 # SOURCETREE
 
 ## Credentials Problem
