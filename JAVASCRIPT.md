@@ -6,14 +6,6 @@
 
 [npm ERR! \AppData\Roaming\npm FIX!](https://www.youtube.com/watch?v=6Abui6Js2zc)
 
-### Fonts: unplugin
-
-**Install**
-
-    npm i --save-dev unplugin-fonts # pnpm add -D unplugin-fonts
-
-[unplugin-fonts](https://www.npmjs.com/package/unplugin-fonts)
-
 ## Plugin
 
 ### vitejs
@@ -264,7 +256,17 @@ The project is almost complete, but there's one issue: the navigation menu doesn
 
 [How to Build a Hamburger Menu in React](https://kenudeh.hashnode.dev/how-to-build-a-responsive-navigation-menu-with-react)
 
-## Inline Styles
+## Font
+
+### Fonts: unplugin
+
+**Install**
+
+    npm i --save-dev unplugin-fonts # pnpm add -D unplugin-fonts
+
+[unplugin-fonts](https://www.npmjs.com/package/unplugin-fonts)
+
+### Size
 
 **Inline Styles and External Stylesheets**
 React allows developers to use inline styles, which are written as a js object and passed directly to the style attribute of an element. 
