@@ -1,91 +1,5 @@
 # REACT
 
-## NPM
-
-### Error [\AppData\Roaming\npm]
-
-[npm ERR! \AppData\Roaming\npm FIX!](https://www.youtube.com/watch?v=6Abui6Js2zc)
-
-### Path Browserify
-
-**Install**
-> You usually do not have to install `path-browserify` yourself! 
-> If your code runs in Node.js, `path` is built in. 
-> If your code runs in the browser, bundlers like **browserify** or **webpack** include the `path-browserify` module by default.
-
-But if none of those apply, with npm do:
-
-    npm install path-browserify
-
-[path-browserify](https://www.npmjs.com/package/path-browserify)
-
-### Namor
-
-**Getting Started**
-
-`$ npm install namor`
-
-    import namor from "namor"
-
-    namor.generate()
-    // "sandwich-invent"
-
-    namor.generate({ salt: 5 })
-    // "sandwich-invent-s86uo"
-
-    namor.generate({ words: 3, dictionary: "rugged" })
-    // "savage-whiskey-stain"
-
-[namor](https://www.npmjs.com/package/namor)
-
-### Material React Table V3
-
-Installation
-View the full **Installation Docs**
-1. Ensure that you have React 18 or later installed
-2. Install Peer Dependencies (Material UI V6)
-
-    `npm install @mui/material @mui/x-date-pickers @mui/icons-material @emotion/react @emotion/styled`
-
-3. Install material-react-table
-
-    `npm install material-react-table`
-
-> `@tanstack/react-table`, `@tanstack/react-virtual`, and `@tanstack/match-sorter-utils` are internal dependencies, so you do NOT need to install them yourself.
-
-[material-react-table](https://www.npmjs.com/package/material-react-table)
-
-### Chackra UI
-
-I'm trying to install `@chakra-ui` and use it with Next, but it doesn't work at all. 
-I uninstalled and installed it again and it doesn't work.
-
-I used `npm i @chakra-ui/react @emotion/react@^11 @emotion/styled@^11 framer-motion@^6` didn't show any error on installation, but when I go to use `import {} from '@chakra-ui/react'` it just doesn't work, it says:
-
-> Cannot find module '@chakra-ui/react' or its corresponding type declarations.
-
-[Cannot find module '@chakra-ui/react' or its corresponding type declarations](https://stackoverflow.com/questions/73897836/cannot-find-module-chakra-ui-react-or-its-corresponding-type-declarations)
-
-## Plugin
-
-### vitejs
-
-> Cannot find module '@vitejs/plugin-react' or its corresponding type
-
-The question itself is hinting what the issue is. 
-You need to install '@vitejs/plugin-react'. 
-For some reason it doesn't get included when you create a vite project.
-
-If you're using yarn
-
-    yarn add @vitejs/plugin-react
-
-if you're using npm
-
-    npm i -S @vitejs/plugin-react 
-
-[Cannot find module '@vitejs/plugin-react' or its corresponding type](https://stackoverflow.com/questions/71286740/cannot-find-module-vitejs-plugin-react-or-its-corresponding-type)
-
 ## React App
 
 > Create React App is a command line utility that generates React projects for you. It’s a convenient tool because it also offers commands to build and optimize your project for production. It uses webpack under the covers to build everything.
@@ -108,6 +22,14 @@ Add Bootstrap’s CSS file as an import in `app/src/index.js`.
     import 'bootstrap/dist/css/bootstrap.min.css';
 
 [Use React and Spring Boot to Build a Simple CRUD App](https://developer.okta.com/blog/2022/06/17/simple-crud-react-and-spring-boot#create-a-react-ui-with-create-react-app)
+
+## Use State
+
+You need to import "useState":
+
+    import React, { useEffect, useState } from "react";
+
+['useState' is not defined no-undef React](https://stackoverflow.com/questions/63705317/usestate-is-not-defined-no-undef-react)
 
 ## Hamburger Menu
 
@@ -595,3 +517,89 @@ For Geist Mono:
     font-family: 'GeistMono-Bold';
 
 [non.geist](https://www.npmjs.com/package/non.geist)
+
+## NPM
+
+### Error [\AppData\Roaming\npm]
+
+[npm ERR! \AppData\Roaming\npm FIX!](https://www.youtube.com/watch?v=6Abui6Js2zc)
+
+### Path Browserify
+
+**Install**
+> You usually do not have to install `path-browserify` yourself! 
+> If your code runs in Node.js, `path` is built in. 
+> If your code runs in the browser, bundlers like **browserify** or **webpack** include the `path-browserify` module by default.
+
+But if none of those apply, with npm do:
+
+    npm install path-browserify
+
+[path-browserify](https://www.npmjs.com/package/path-browserify)
+
+### Namor
+
+**Getting Started**
+
+`$ npm install namor`
+
+    import namor from "namor"
+
+    namor.generate()
+    // "sandwich-invent"
+
+    namor.generate({ salt: 5 })
+    // "sandwich-invent-s86uo"
+
+    namor.generate({ words: 3, dictionary: "rugged" })
+    // "savage-whiskey-stain"
+
+[namor](https://www.npmjs.com/package/namor)
+
+### Material React Table V3
+
+Installation
+View the full **Installation Docs**
+1. Ensure that you have React 18 or later installed
+2. Install Peer Dependencies (Material UI V6)
+
+    `npm install @mui/material @mui/x-date-pickers @mui/icons-material @emotion/react @emotion/styled`
+
+3. Install material-react-table
+
+    `npm install material-react-table`
+
+> `@tanstack/react-table`, `@tanstack/react-virtual`, and `@tanstack/match-sorter-utils` are internal dependencies, so you do NOT need to install them yourself.
+
+[material-react-table](https://www.npmjs.com/package/material-react-table)
+
+### Chackra UI
+
+I'm trying to install `@chakra-ui` and use it with Next, but it doesn't work at all. 
+I uninstalled and installed it again and it doesn't work.
+
+I used `npm i @chakra-ui/react @emotion/react@^11 @emotion/styled@^11 framer-motion@^6` didn't show any error on installation, but when I go to use `import {} from '@chakra-ui/react'` it just doesn't work, it says:
+
+> Cannot find module '@chakra-ui/react' or its corresponding type declarations.
+
+[Cannot find module '@chakra-ui/react' or its corresponding type declarations](https://stackoverflow.com/questions/73897836/cannot-find-module-chakra-ui-react-or-its-corresponding-type-declarations)
+
+## Plugin
+
+### vitejs
+
+> Cannot find module '@vitejs/plugin-react' or its corresponding type
+
+The question itself is hinting what the issue is. 
+You need to install '@vitejs/plugin-react'. 
+For some reason it doesn't get included when you create a vite project.
+
+If you're using yarn
+
+    yarn add @vitejs/plugin-react
+
+if you're using npm
+
+    npm i -S @vitejs/plugin-react 
+
+[Cannot find module '@vitejs/plugin-react' or its corresponding type](https://stackoverflow.com/questions/71286740/cannot-find-module-vitejs-plugin-react-or-its-corresponding-type)
