@@ -484,22 +484,6 @@ Below example can fix all your issues:
 
 [Linking button to another page](https://stackoverflow.com/questions/44387318/linking-button-to-another-page)
 
-## React Table
-
-### Base Setup
-
-> In a situation where you have successfully added all your data to hygraph, or you have your content API ready, we can now fetch these data into our application and store it in a state.
-
-> To fetch our data from Hygraph, we use GraphQL using the **graphql-request library**. 
-> We can install this library using the command below in our project directory. 
-> Also, we will be using **TanStack** table’s **React library** to build our table. 
-> We will need to install this library as well.
-
-    npm i graphql-request  
-    npm i @tanstack/react-table
-
-[React Table: A Complete Guide](https://hygraph.com/blog/react-table)
-
 ## Font
 
 ### Fonts: unplugin
@@ -610,6 +594,21 @@ For Geist Mono:
 
 [non.geist](https://www.npmjs.com/package/non.geist)
 
+## React Table
+
+**Base Setup**
+> In a situation where you have successfully added all your data to hygraph, or you have your content API ready, we can now fetch these data into our application and store it in a state.
+
+> To fetch our data from Hygraph, we use GraphQL using the **graphql-request library**. 
+> We can install this library using the command below in our project directory. 
+> Also, we will be using **TanStack** table’s **React library** to build our table. 
+> We will need to install this library as well.
+
+    npm i graphql-request  
+    npm i @tanstack/react-table
+
+[React Table: A Complete Guide](https://hygraph.com/blog/react-table)
+
 ## NPM
 
 ### Error [\AppData\Roaming\npm]
@@ -675,6 +674,14 @@ I used `npm i @chakra-ui/react @emotion/react@^11 @emotion/styled@^11 framer-mot
 > Cannot find module '@chakra-ui/react' or its corresponding type declarations.
 
 [Cannot find module '@chakra-ui/react' or its corresponding type declarations](https://stackoverflow.com/questions/73897836/cannot-find-module-chakra-ui-react-or-its-corresponding-type-declarations)
+
+### Styled Component
+
+You are missing an "s" at the end of `styled-components`
+
+    npm i styled-components
+
+[Module not found: Can't resolve 'styled-component' [closed]](https://stackoverflow.com/questions/54961117/module-not-found-cant-resolve-styled-component)
 
 ## Plugin
 
