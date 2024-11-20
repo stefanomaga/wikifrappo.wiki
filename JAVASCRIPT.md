@@ -55,6 +55,17 @@ View the full **Installation Docs**
 
 [material-react-table](https://www.npmjs.com/package/material-react-table)
 
+### Chackra UI
+
+I'm trying to install `@chakra-ui` and use it with Next, but it doesn't work at all. 
+I uninstalled and installed it again and it doesn't work.
+
+I used `npm i @chakra-ui/react @emotion/react@^11 @emotion/styled@^11 framer-motion@^6` didn't show any error on installation, but when I go to use `import {} from '@chakra-ui/react'` it just doesn't work, it says:
+
+> Cannot find module '@chakra-ui/react' or its corresponding type declarations.
+
+[Cannot find module '@chakra-ui/react' or its corresponding type declarations](https://stackoverflow.com/questions/73897836/cannot-find-module-chakra-ui-react-or-its-corresponding-type-declarations)
+
 ## Plugin
 
 ### vitejs
