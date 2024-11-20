@@ -224,3 +224,21 @@ Copy the following command on the prompt and execute it:
 `Dism.exe /online /enable-feature /featurename:NetFX3 /source:C:\ /LimitAccess`
 
 [Troubleshooting: Installing .NET Framework 3.5](https://brainlatam.com/blog/troubleshooting-installing-net-framework-3-5-335#:~:text=Go%20to%20Control%20Panel%20%3E%20Programs,Windows%20command%20prompt%20(CMD).)
+
+## EXOCAD
+
+**C:\Users\<USER>\AppData\Roaming\DentalDB\usersettings-db.xml**
+
+FROM
+
+    <?xml version="1.0"?>
+    <ApplicationSettingsDB>
+      <DataStoragePath>\\Qlab_nb\q-lab dental\CAD\1. Exocad Project\2. North Bridge\Exocad__HPC0003408</DataStoragePath>
+    </ApplicationSettingsDB>
+
+TO
+
+    <?xml version="1.0"?>
+    <ApplicationSettingsDB>
+      <DataStoragePath>Y:\CAD\1. Exocad Project\2. North Bridge\Exocad__HPC0003408</DataStoragePath>
+    </ApplicationSettingsDB>
