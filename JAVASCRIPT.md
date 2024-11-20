@@ -19,6 +19,25 @@ But if none of those apply, with npm do:
 
 [path-browserify](https://www.npmjs.com/package/path-browserify)
 
+### Namor
+
+**Getting Started**
+
+`$ npm install namor`
+
+    import namor from "namor"
+
+    namor.generate()
+    // "sandwich-invent"
+
+    namor.generate({ salt: 5 })
+    // "sandwich-invent-s86uo"
+
+    namor.generate({ words: 3, dictionary: "rugged" })
+    // "savage-whiskey-stain"
+
+[namor](https://www.npmjs.com/package/namor)
+
 ## Plugin
 
 ### vitejs
