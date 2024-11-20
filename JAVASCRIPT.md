@@ -6,6 +6,19 @@
 
 [npm ERR! \AppData\Roaming\npm FIX!](https://www.youtube.com/watch?v=6Abui6Js2zc)
 
+### Path Browserify
+
+**Install**
+> You usually do not have to install `path-browserify` yourself! 
+> If your code runs in Node.js, `path` is built in. 
+> If your code runs in the browser, bundlers like **browserify** or **webpack** include the `path-browserify` module by default.
+
+But if none of those apply, with npm do:
+
+    npm install path-browserify
+
+[path-browserify](https://www.npmjs.com/package/path-browserify)
+
 ## Plugin
 
 ### vitejs
