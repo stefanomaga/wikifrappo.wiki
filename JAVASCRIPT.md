@@ -23,6 +23,14 @@ Add Bootstrap’s CSS file as an import in `app/src/index.js`.
 
 [Use React and Spring Boot to Build a Simple CRUD App](https://developer.okta.com/blog/2022/06/17/simple-crud-react-and-spring-boot#create-a-react-ui-with-create-react-app)
 
+## Use State
+
+You need to import "useState":
+
+    import React, { useEffect, useState } from "react";
+
+['useState' is not defined no-undef React](https://stackoverflow.com/questions/63705317/usestate-is-not-defined-no-undef-react)
+
 ## Folder Structure
 
 **Intermediate Folder Structure**
@@ -98,14 +106,6 @@ Add Bootstrap’s CSS file as an import in `app/src/index.js`.
 > At a certain size nearly all your code will be shared across multiple pages which is where the advanced folder structure comes in.
 
 [How To Structure React Projects From Beginner To Advanced](https://blog.webdevsimplified.com/2022-07/react-folder-structure/)
-
-## Use State
-
-You need to import "useState":
-
-    import React, { useEffect, useState } from "react";
-
-['useState' is not defined no-undef React](https://stackoverflow.com/questions/63705317/usestate-is-not-defined-no-undef-react)
 
 ## Hamburger Menu
 
@@ -483,6 +483,22 @@ Below example can fix all your issues:
      export default Page2;
 
 [Linking button to another page](https://stackoverflow.com/questions/44387318/linking-button-to-another-page)
+
+## React Table
+
+### Base Setup
+
+> In a situation where you have successfully added all your data to hygraph, or you have your content API ready, we can now fetch these data into our application and store it in a state.
+
+> To fetch our data from Hygraph, we use GraphQL using the **graphql-request library**. 
+> We can install this library using the command below in our project directory. 
+> Also, we will be using **TanStack** table’s **React library** to build our table. 
+> We will need to install this library as well.
+
+    npm i graphql-request  
+    npm i @tanstack/react-table
+
+[React Table: A Complete Guide](https://hygraph.com/blog/react-table)
 
 ## Font
 
