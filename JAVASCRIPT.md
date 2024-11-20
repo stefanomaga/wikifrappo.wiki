@@ -23,13 +23,48 @@ Add Bootstrap’s CSS file as an import in `app/src/index.js`.
 
 [Use React and Spring Boot to Build a Simple CRUD App](https://developer.okta.com/blog/2022/06/17/simple-crud-react-and-spring-boot#create-a-react-ui-with-create-react-app)
 
-## Use State
+## React Use 
+
+### Use State
 
 You need to import "useState":
 
     import React, { useEffect, useState } from "react";
 
 ['useState' is not defined no-undef React](https://stackoverflow.com/questions/63705317/usestate-is-not-defined-no-undef-react)
+
+### Use Location
+
+> Trying to use the useLocation hooks introduced in react-router-dom 5.1 but throws an error - Object is not a function .
+
+I have pasted a gist of my code below
+
+> Using
+> react - 16.13
+> react-router-dom - 5.2.0
+
+**App.js**
+
+    <Router>
+      <Switch>
+        <Redirect exact from='/' to='/home' />
+        <Route id='home' path='/home' component={Home} />
+
+      </Switch>
+    </Router>
+
+**Home.js**
+
+    import { useLocation } from 'react-router-dom';
+
+    function Home() {
+      const [loc] = useLocation(); // throwing an error here
+      console.log('ProductList -> loc', loc);
+  
+       return <div>Home</div>
+    }
+
+[useLocation throwing Object is not a function](https://stackoverflow.com/questions/63424050/uselocation-throwing-object-is-not-a-function)
 
 ## Folder Structure
 
