@@ -38,6 +38,23 @@ But if none of those apply, with npm do:
 
 [namor](https://www.npmjs.com/package/namor)
 
+### Material React Table V3
+
+Installation
+View the full **Installation Docs**
+1. Ensure that you have React 18 or later installed
+2. Install Peer Dependencies (Material UI V6)
+
+    `npm install @mui/material @mui/x-date-pickers @mui/icons-material @emotion/react @emotion/styled`
+
+3. Install material-react-table
+
+    `npm install material-react-table`
+
+> `@tanstack/react-table`, `@tanstack/react-virtual`, and `@tanstack/match-sorter-utils` are internal dependencies, so you do NOT need to install them yourself.
+
+[material-react-table](https://www.npmjs.com/package/material-react-table)
+
 ## Plugin
 
 ### vitejs
