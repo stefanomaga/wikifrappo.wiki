@@ -1,6 +1,4 @@
-# ASCII
-
-## Tag 
+# TAG 
 
 ### Img
 
@@ -90,17 +88,10 @@ Define important text in a document:
 
 [HTML strong Tag](https://www.w3schools.com/tags/tag_strong.asp)
 
-## Space (%20)
-> The 20 in hexadecimal numbering system is 32 in decimal. 
-> 32 is the character code for a space. 
-> The % is the marker to indicate the use of hexadecimal.
+### Table
 
-[How did "%20" become to mean a space in a URL?](https://www.quora.com/How-did-20-become-to-mean-a-space-in-a-URL#:~:text=A%20space%20is%20assigned%20number,20and%20services.html.))
-
-## Table
-
-Approach 1: Table with Hardcoded values
-> Using HTML tables along with the hardcoded data we will simply used the HTML table elements which are `<table>`, `<tr>`, `<th>`, and <td> elements.
+**Approach 1: Table with Hardcoded values**
+Using HTML tables along with the hardcoded data we will simply used the HTML table elements which are `<table>`, `<tr>`, `<th>`, and <td> elements.
 
 Example: We will see how to create a table using the hardcoded values using **HTML tables**.  
 
@@ -139,3 +130,36 @@ Example: We will see how to create a table using the hardcoded values using **HT
     export default App;
 
 [How to create a table in ReactJS ?](https://www.geeksforgeeks.org/how-to-create-a-table-in-reactjs/)
+
+# ASCII
+
+## Space (%20)
+> The 20 in hexadecimal numbering system is 32 in decimal. 
+> 32 is the character code for a space. 
+> The % is the marker to indicate the use of hexadecimal.
+
+[How did "%20" become to mean a space in a URL?](https://www.quora.com/How-did-20-become-to-mean-a-space-in-a-URL#:~:text=A%20space%20is%20assigned%20number,20and%20services.html.))
+
+# STYLE
+
+## Padding
+
+The better approach uses Shredder's css rule: padding: 0 15px 0 15px only instead of inline css, define a css rule that applies to all tds. Do This by using a style tag in your page:
+
+    <style type="text/css">
+      td {
+        padding: 0 15px;
+      }
+    </style>
+
+or give the table a class like "paddingBetweenCols" and in the site css use
+
+    .paddingBetweenCols td {
+      padding: 0 15px;
+    }
+
+> The site css approach defines a central rule that can be reused by all pages.
+
+> If your doing to use the site css approach, it would be best to define a class like above and apply the padding to the class...unless you want all td's on the entire site to have the same rule applied.
+
+[HTML table needs spacing between columns, not rows](https://stackoverflow.com/questions/11800975/html-table-needs-spacing-between-columns-not-rows)
