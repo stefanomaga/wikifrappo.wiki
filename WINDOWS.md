@@ -203,3 +203,24 @@ If you need to free up more space, you can also delete system files:
 > **Note:** If you notice that the Temp folder fills up quickly after running Disk Cleanup, see **Low Disk Space error due to a full Temp folder**.
 
 [Disk cleanup in Windows](https://support.microsoft.com/en-us/windows/disk-cleanup-in-windows-8a96ff42-5751-39ad-23d6-434b4d5b9a68)
+
+## .NET
+
+**Troubleshooting: Installing .NET Framework 3.5**
+> When installing softwares like E-prime or BrainVision Analyzer, we are required to install .NET Framework 3.5 component. 
+> Although the process is straightforward and sometimes we already have the component previously installed, it is possible that the installation causes an error (error code 0x800F081F), specially if your laboratory computer uses Windows 10. 
+
+Here we show you how to solve this issue.
+
+1. First, you can check if the component is already installed on your device. 
+2. Go to Control Panel > Programs > Turn Windows features on or off, verify if .NET Framework 3.5 checkbox is selected and then proceed with the software installation.
+
+> If the error persits, we will have to force the installation with the Windows command prompt (CMD). 
+> Prior to this step, we need to have the .NET Framework installation package in our device, which you can typically find on the 'Components' folder of the software we are trying to install (if you can't find in, it is also available for **direct download on the Microsoft's website**). 
+> For now, you can leave the installation package on your local disk folder (C:\).
+
+Go to Start Menu and type 'cmd' and open it with administrator privileges. 
+Copy the following command on the prompt and execute it:
+`Dism.exe /online /enable-feature /featurename:NetFX3 /source:C:\ /LimitAccess`
+
+[Troubleshooting: Installing .NET Framework 3.5](https://brainlatam.com/blog/troubleshooting-installing-net-framework-3-5-335#:~:text=Go%20to%20Control%20Panel%20%3E%20Programs,Windows%20command%20prompt%20(CMD).)
