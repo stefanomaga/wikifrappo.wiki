@@ -96,3 +96,46 @@ Define important text in a document:
 > The % is the marker to indicate the use of hexadecimal.
 
 [How did "%20" become to mean a space in a URL?](https://www.quora.com/How-did-20-become-to-mean-a-space-in-a-URL#:~:text=A%20space%20is%20assigned%20number,20and%20services.html.))
+
+## Table
+
+Approach 1: Table with Hardcoded values
+> Using HTML tables along with the hardcoded data we will simply used the HTML table elements which are `<table>`, `<tr>`, `<th>`, and <td> elements.
+
+Example: We will see how to create a table using the hardcoded values using **HTML tables**.  
+
+    // Filename - App.js
+    import './App.css';
+
+    function App() {
+    return (
+    <div className="App">
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Gender</th>
+            </tr>
+            <tr>
+                <td>Anom</td>
+                <td>19</td>
+                <td>Male</td>
+            </tr>
+            <tr>
+                <td>Megha</td>
+                <td>19</td>
+                <td>Female</td>
+            </tr>
+            <tr>
+                <td>Subham</td>
+                <td>25</td>
+                <td>Male</td>
+            </tr>
+        </table>
+    </div>
+    );
+    }
+
+    export default App;
+
+[How to create a table in ReactJS ?](https://www.geeksforgeeks.org/how-to-create-a-table-in-reactjs/)
