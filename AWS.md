@@ -31,3 +31,54 @@ To create a new `Music` table using the DynamoDB console:
     e. Choose **Save changes**.
 
 [Step 1: Create a table in DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/getting-started-step-1.html)
+
+## Write Data
+
+**AWS Management Console**
+Follow these steps to write data to the Music table using the DynamoDB console.
+
+1. Open the DynamoDB console at **https://console.aws.amazon.com/dynamodb/**.
+2. In the left navigation pane, choose **Tables**.
+3. On the **Tables** page, choose the Music table.
+4. Choose **Explore** table items.
+5. In the **Items returned** section, choose **Create item**.
+6. On the **Create item** page, do the following to add items to your table:
+
+    a. Choose **Add new attribute**, and then choose **Number**.
+
+    b. For Attribute name, enter `Awards`.
+
+    c. Repeat this process to create an `AlbumTitle` of type **String**.
+
+    d. Enter the following values for your item:
+
+        i. For **Artist**, enter `No One You Know`.
+
+        ii. For **SongTitle**, enter `Call Me Today`.
+
+        iii. For **AlbumTitle**, enter `Somewhat Famous`.
+
+        iv. For **Awards**, enter `1`.
+
+7. Choose **Create item**.
+8. Repeat this process and create another item with the following values:
+
+    a. For **Artist**, enter `Acme Band`.
+
+    b. For **SongTitle** enter `Happy Day`.
+
+    c. For **AlbumTitle**, enter `Songs About Life`.
+
+    d. For **Awards**, enter `10`.
+
+9. Do this one more time to create another item with the same **Artist** as the previous step, but different values for the other attributes:
+
+    a. For **Artist**, enter `Acme Band`.
+
+    b. For **SongTitle** enter `PartiQL Rocks`.
+
+    c. For **AlbumTitle**, enter `Another Album Title`.
+
+    d. For **Awards**, enter `8`.
+
+[Step 2: Write data to a DynamoDB table](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/getting-started-step-2.html)
