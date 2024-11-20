@@ -484,6 +484,47 @@ Below example can fix all your issues:
 
 [Linking button to another page](https://stackoverflow.com/questions/44387318/linking-button-to-another-page)
 
+### Background Colour: Active Link
+
+> If activeStyle doesn't work for You, I think that's because You must be in react-router-dom V6.
+
+In V6 I use a little tip :
+
+    const Menu = () => {
+        const {pathname} = useLocation();
+
+        return (
+            <ul>
+                <ul>
+                  <Link className={(pathname === '/homepage') ? 'active' : ''} to="/homepage">Dashboard</Link>
+                  <Link className={(pathname === '/customers') ? 'active' : ''} to="/customers">Customers</Link>
+                  <Link className={(pathname === '/products') ? 'active' : ''} to="/products">Products</Link>
+                  <Link className={(pathname === '/orders') ? 'active' : ''} to="/orders">Orders</Link>
+                  <Link className={(pathname === '/analytics') ? 'active' : ''} to="/analytics">Analytics</Link>
+                  <Link className={(pathname === '/categories') ? 'active' : ''} to="/categories">Categories</Link>
+                  <Link className={(pathname === '/discount') ? 'active' : ''} to="/discount">Discount</Link>
+                  <Link className={(pathname === '/inventory') ? 'active' : ''} to="/inventory">Inventory</Link>
+                  <Link className={(pathname === '/settings') ? 'active' : ''} to="/settings">Settings</Link>
+                 </ul>
+            </ul>
+        )
+
+    }
+
+So, as You can see, I use pathname to get location. 
+And in className I use a ternary function to apply active class or not. 
+If You also use a class for each Link, you could do :
+
+    className={`menu_item ${(pathname === '/') ? 'active' : ''}`}
+
+> In this case Your Link will have "menu_item" as class and if it's active "menu_item active".
+
+> In the documentation, they use a different way, but I think it's more simple like that.
+
+> Edit: I forgot to point out that in Your css You must use "ul a.active" instead of "ul a:active"
+
+[background colour for active link in ReactJS](https://stackoverflow.com/questions/70958339/background-colour-for-active-link-in-reactjs)
+
 ## Font
 
 ### Fonts: unplugin
