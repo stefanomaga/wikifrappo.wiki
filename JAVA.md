@@ -594,6 +594,16 @@ Deleting provided scope of spring-boot-starter-tomcat dependency helps me.
 
 [IntelliJ Process finished with exit code 0 when spring-boot run](https://stackoverflow.com/questions/32758996/intellij-process-finished-with-exit-code-0-when-spring-boot-run)
 
+## Server Port
+
+By default springboot uses port 8080,you can change the port from 8080 to someother port,you can configure this in your application.properties file
+
+    Server.port= anyportnumber
+
+> I think this is the one you are looking for!,,Hope this helps
+
+[Running Spring Boot application but Jenkins hijacks the port](https://stackoverflow.com/questions/75215583/running-spring-boot-application-but-jenkins-hijacks-the-port)
+
 # JAVADOC
 
 ## @author Tag
