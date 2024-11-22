@@ -507,6 +507,67 @@ First, let’s create methods for reading tracks:
 > The DynamoDB asynchronous client returns a **CompletableFuture** as its result. 
 > The Reactor library allows us to create Mono objects from a **CompletableFuture** using the **Mono::fromFuture** method.
 
+## Create, Update, Delete
+
+Next, we implement methods for creating, updating and deleting tracks:
+
+    public Mono<Track> create(TrackCreateOrUpdateRequest request) {
+        // fields fileKey and FileUrl are empty, 
+        // because audio file is not uploaded yet
+        Track track = new Track(
+                UUID.randomUUID().toString(),
+                request.name(),
+                "",
+                ""
+        );
+        PutItemRequest putItemRequest = PutItemRequest.builder()
+                .tableName(DynamoDbTables.TRACKS)
+                .item(track.toMap())
+                .build();
+        CompletableFuture<PutItemResponse> responseFuture = dynamoDb.putItem(putItemRequest);
+        return Mono.fromFuture(responseFuture)
+                .map(putItemResponse -> {
+                    AwsSdkUtils.checkSdkResponse(putItemResponse);
+                    return track;
+                });
+    }
+
+    public Mono<Track> update(String trackId, TrackCreateOrUpdateRequest request) {
+        Mono<Track> trackMono = this.getById(trackId);
+        return trackMono.flatMap(currentTrack -> {
+            Track updatedTrack = new Track(
+                    currentTrack.uid(),
+                    request.name(),
+                    currentTrack.fileKey(),
+                    currentTrack.fileUrl()
+            );
+            PutItemRequest putItemRequest = PutItemRequest.builder()
+                    .tableName(DynamoDbTables.TRACKS)
+                    .item(updatedTrack.toMap())
+                    .build();
+            return Mono.fromFuture(dynamoDb.putItem(putItemRequest));
+        }).flatMap(response -> {
+            AwsSdkUtils.checkSdkResponse(response);
+            return this.getById(trackId);
+        });
+    }
+
+    public Mono<Track> delete(String trackId) {
+        Mono<Track> trackMono = this.getById(trackId);
+        DeleteItemRequest deleteItemRequest = DeleteItemRequest.builder()
+                .tableName(DynamoDbTables.TRACKS)
+                .key(Map.of("uid", AttributeValue.builder().s(trackId).build()))
+                .build();
+        CompletableFuture<DeleteItemResponse> deleteFuture = dynamoDb.deleteItem(deleteItemRequest);
+        return trackMono.zipWith(Mono.fromFuture(deleteFuture))
+                .map(objects -> {
+                    Track currentTrack = objects.getT1();
+                    DeleteItemResponse deleteResponse = objects.getT2();
+                    AwsSdkUtils.checkSdkResponse(deleteResponse);
+                    return currentTrack;
+                });
+    }
+
 ## File Response
 
 Information about the uploaded file is saved in the intermediate **FileResponse** object.
