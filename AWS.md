@@ -349,6 +349,34 @@ We will store the list of DynamoDB table names in a separate class **DynamoDbTab
         public static final String TRACKS = "aws_sound.tracks";
     }
 
+## File Utils
+
+In this case, we used a small utility to convert **Flux<DataBuffer> to Mono<ByteBuffer>**. 
+The code of the utility is below:
+
+    package com.example.awssoundservice.common.utils;
+
+    import lombok.extern.slf4j.Slf4j;
+    import org.springframework.core.io.buffer.DataBuffer;
+    import org.springframework.core.io.buffer.DataBufferUtils;
+    import reactor.core.publisher.Flux;
+    import reactor.core.publisher.Mono;
+
+    import java.nio.ByteBuffer;
+
+    @Slf4j
+    public class FileUtils {
+
+        public static Mono<ByteBuffer> dataBuffersToByteBuffer(Flux<DataBuffer> buffers) {
+            return DataBufferUtils.join(buffers).map(dataBuffer -> {
+                ByteBuffer buffer = ByteBuffer.allocate(dataBuffer.readableByteCount());
+                dataBuffer.toByteBuffer(buffer);
+                return buffer;
+            });
+        }
+
+    }
+
 ## ReST API
 
 Now let’s write the REST API:
