@@ -242,3 +242,12 @@ TO
     <ApplicationSettingsDB>
       <DataStoragePath>Y:\CAD\1. Exocad Project\2. North Bridge\Exocad__HPC0003408</DataStoragePath>
     </ApplicationSettingsDB>
+
+## JDK
+
+[How to Install Jenkins on Windows](https://www.youtube.com/watch?v=XuMrEDA8cAI)
+
+## JENKINS
+
+[How to Install Jenkins on Windows](https://www.youtube.com/watch?v=XuMrEDA8cAI)
+
