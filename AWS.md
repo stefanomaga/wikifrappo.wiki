@@ -242,6 +242,52 @@ Let’s add settings to application.properties:
 > In the **aws.region** parameter, specify the name of the region where the DynamoDB and S3 services are located, for example, **eu-north-1**. 
 > We created values for the **aws.access-key** and **aws.secret-key** parameters at the IAM setup section.
 
+## DynamoDB Config
+
+Let’s create the config for DynamoDB. In the configuration, you need to create an asynchronous client, since we use Spring WebFlux.
+
+    package com.example.awssoundservice.config;
+
+    import org.springframework.beans.factory.annotation.Value;
+    import org.springframework.context.annotation.Bean;
+    import org.springframework.context.annotation.Configuration;
+    import software.amazon.awssdk.auth.credentials.AwsCredentials;
+    import software.amazon.awssdk.auth.credentials.StaticCredentialsProvider;
+    import software.amazon.awssdk.regions.Region;
+    import software.amazon.awssdk.services.dynamodb.DynamoDbAsyncClient;
+
+    @Configuration
+    public class DynamoDbConfig {
+
+        @Value("${aws.region}")
+        private String region;
+
+        @Value("${aws.access-key}")
+        private String accessKey;
+
+        @Value("${aws.secret-key}")
+        private String secretKey;
+
+        @Bean
+       public DynamoDbAsyncClient dynamoDbAsyncClient() {
+            return DynamoDbAsyncClient.builder()
+                    .region(Region.of(region))
+                    .credentialsProvider(StaticCredentialsProvider.create(new AwsCredentials() {
+                        @Override
+                        public String accessKeyId() {
+                            return accessKey;
+                        }
+
+                        @Override
+                        public String secretAccessKey() {
+                            return secretKey;
+                        }
+                    }))
+                    .build();
+        }
+
+    }
+
 ## ReST API
 
 Now let’s write the REST API:
