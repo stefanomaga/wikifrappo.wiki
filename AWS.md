@@ -434,6 +434,79 @@ The code of the utility is below:
 
     }
 
+## Service
+
+Now let’s create a service with business logic. 
+First, let’s create methods for reading tracks:
+
+    package com.example.awssoundservice.service;
+
+    import com.example.awssoundservice.common.DynamoDbTables;
+    import com.example.awssoundservice.common.utils.AwsSdkUtils;
+    import com.example.awssoundservice.common.utils.FileUtils;
+    import com.example.awssoundservice.model.Track;
+    import com.example.awssoundservice.request.TrackCreateOrUpdateRequest;
+    import com.example.awssoundservice.response.FileResponse;
+    import lombok.RequiredArgsConstructor;
+    import lombok.extern.slf4j.Slf4j;
+    import org.springframework.beans.factory.annotation.Value;
+    import org.springframework.http.codec.multipart.FilePart;
+    import org.springframework.stereotype.Service;
+    import reactor.core.publisher.Mono;
+    import software.amazon.awssdk.core.async.AsyncRequestBody;
+    import software.amazon.awssdk.services.dynamodb.DynamoDbAsyncClient;
+    import software.amazon.awssdk.services.dynamodb.model.*;
+    import software.amazon.awssdk.services.s3.S3AsyncClient;
+    import software.amazon.awssdk.services.s3.model.*;
+
+    import java.nio.ByteBuffer;
+    import java.util.List;
+    import java.util.Map;
+    import java.util.Objects;
+    import java.util.UUID;
+    import java.util.concurrent.CompletableFuture;
+
+    @Slf4j
+    @Service
+    @RequiredArgsConstructor
+    public class TrackService {
+
+        private final S3AsyncClient s3AsyncClient;
+        private final DynamoDbAsyncClient dynamoDb;
+
+        @Value("${aws.s3.track-bucket}")
+        private String bucket;
+    
+        public Mono<Track> getById(String trackId) {
+            GetItemRequest getItemRequest = GetItemRequest.builder()
+                    .tableName(DynamoDbTables.TRACKS)
+                    .key(Map.of("uid", AttributeValue.builder().s(trackId).build()))
+                    .build();
+            CompletableFuture<GetItemResponse> future = dynamoDb.getItem(getItemRequest);
+            return Mono.fromFuture(future)
+                    .map(getItemResponse -> {
+                        AwsSdkUtils.checkSdkResponse(getItemResponse);
+                        return Track.from(getItemResponse.item());
+                    });
+        }
+
+        public Mono<List<Track>> getAll() {
+            ScanRequest scanRequest = ScanRequest.builder()
+                    .tableName(DynamoDbTables.TRACKS)
+                    .build();
+            CompletableFuture<ScanResponse> future = dynamoDb.scan(scanRequest);
+            return Mono.fromFuture(future)
+                    .map(scanResponse -> {
+                        AwsSdkUtils.checkSdkResponse(scanResponse);
+                        return Track.fromList(scanResponse.items());
+                    });
+        }
+    
+    }
+
+> The DynamoDB asynchronous client returns a **CompletableFuture** as its result. 
+> The Reactor library allows us to create Mono objects from a **CompletableFuture** using the **Mono::fromFuture** method.
+
 ## File Response
 
 Information about the uploaded file is saved in the intermediate **FileResponse** object.
