@@ -568,6 +568,58 @@ Next, we implement methods for creating, updating and deleting tracks:
                 });
     }
 
+## Upload
+
+Now let’s implement the method that will upload audio files to S3.
+
+    public Mono<Track> uploadTrackFile(String trackId, FilePart filePart) {
+        String filename = filePart.filename();
+        String fileKey = trackId + "/" + filename;
+        PutObjectRequest putObjectRequest = PutObjectRequest.builder()
+                .bucket(bucket)
+                .key(fileKey)
+                .contentType(Objects.requireNonNull(filePart.headers().getContentType()).toString())
+                .build();
+        // convert Flux<DataBuffer> to Mono<ByteBuffer>,
+        // to send the entire file data to S3
+        Mono<ByteBuffer> fileByteBuffer = FileUtils.dataBuffersToByteBuffer(filePart.content());
+        return fileByteBuffer
+                .flatMap(buffer -> Mono.fromFuture(
+                        s3AsyncClient.putObject(putObjectRequest, AsyncRequestBody.fromByteBuffer(buffer))
+                ))
+                .map(putObjectResponse -> {
+                    AwsSdkUtils.checkSdkResponse(putObjectResponse);
+                    GetUrlRequest getUrlRequest = GetUrlRequest.builder().bucket(bucket).key(fileKey).build();
+                    String fileUrl = s3AsyncClient.utilities().getUrl(getUrlRequest).toExternalForm();
+                    return new FileResponse(
+                            fileKey,
+                            fileUrl
+                    );
+                })
+                .flatMap(fileResponse -> this.addFileInfoToTrack(trackId, fileResponse));
+    }
+
+    // save the file info (fileKey and fileUrl) to DynamoDB
+    private Mono<Track> addFileInfoToTrack(String trackId, FileResponse fileResponse) {
+        Mono<Track> track = this.getById(trackId);
+        return track.flatMap(currentTrack -> {
+            Track updatedTrack = new Track(
+                    currentTrack.uid(),
+                    currentTrack.name(),
+                    fileResponse.fileKey(),
+                    fileResponse.fileUrl()
+            );
+            PutItemRequest putItemRequest = PutItemRequest.builder()
+                    .tableName(DynamoDbTables.TRACKS)
+                    .item(updatedTrack.toMap())
+                    .build();
+            return Mono.fromFuture(dynamoDb.putItem(putItemRequest));
+        }).flatMap(putItemResponse -> {
+            AwsSdkUtils.checkSdkResponse(putItemResponse);
+            return this.getById(trackId);
+        });
+    }
+
 ## File Response
 
 Information about the uploaded file is saved in the intermediate **FileResponse** object.
@@ -671,6 +723,25 @@ Now let’s write the REST API:
             return file
                     .flatMap(filePart -> trackService.uploadTrackFile(uid, filePart))
                     .map(GeneralResponse::successResponse);
+        }
+
+    }
+
+## General Response
+
+The controller code is very simple, there is just one more class that wraps all responses from trackService — **GeneralResponse**. 
+The code for this class is below:
+
+    package com.example.awssoundservice.response;
+
+    public record GeneralResponse<T>(
+            Integer statusCode,
+            String message,
+            T data
+    ) {
+
+        public static <T> GeneralResponse<T> successResponse(T data) {
+            return new GeneralResponse<>(200, "OK", data);
         }
 
     }
