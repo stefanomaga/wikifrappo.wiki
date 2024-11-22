@@ -103,3 +103,7 @@ You can then interact with your pages from the bucket as if they were hosted on 
 ## Create Website
 
 [Create Website Using Amazon S3 Bucket | AWS Cloud Practitioner Series](https://www.youtube.com/watch?v=v_8GcKZNFYM)
+
+## Deploy React Application
+
+[Deploy Your React Application to AWS S3](https://www.youtube.com/watch?v=lQLzKvYK2vI)
