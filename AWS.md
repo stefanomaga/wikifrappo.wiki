@@ -229,6 +229,19 @@ We will use Spring Boot 3.3.3 and Maven. The full pom.xml setup is below:
 
     </project>
 
+## application.properties
+
+Let’s add settings to application.properties:
+
+    spring.application.name=aws-sound-service
+    aws.region=<your_region>
+    aws.access-key=<your_access_key>
+    aws.secret-key=<your_secred_key>
+    aws.s3.track-bucket=aws-tutorial-tracks
+
+> In the **aws.region** parameter, specify the name of the region where the DynamoDB and S3 services are located, for example, **eu-north-1**. 
+> We created values for the **aws.access-key** and **aws.secret-key** parameters at the IAM setup section.
+
 ## ReST API
 
 Now let’s write the REST API:
