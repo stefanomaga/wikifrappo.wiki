@@ -339,6 +339,16 @@ And we will also create an asynchronous S3 client:
 
     }
 
+## DynamoDB Tables
+
+We will store the list of DynamoDB table names in a separate class **DynamoDbTables**:
+
+    package com.example.awssoundservice.common;
+
+    public class DynamoDbTables {
+        public static final String TRACKS = "aws_sound.tracks";
+    }
+
 ## ReST API
 
 Now let’s write the REST API:
