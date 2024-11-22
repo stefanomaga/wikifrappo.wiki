@@ -1,6 +1,26 @@
 # JENKINS
 
+## Pipeline
+
+### Label
+
+Go to Manage Jenkins->Manage Nodes. 
+You can chose one of these nodes as your agent. 
+Take the string from the column "name". 
+If the name of one of your nodes is for example "master" you can write:
+
+    pipeline {
+        agent {
+            label 'master'
+        }
+        ...
+    }
+
+[Jenkins doesn't have label Linux](https://stackoverflow.com/questions/52644447/jenkins-doesnt-have-label-linux)
+
 ## Bitbucket
+
+### Bitbucket Project
 
 [How to Create a Bitbucket Project in Jenkins](https://www.youtube.com/watch?v=85b6fiVolfk)
 
@@ -54,3 +74,30 @@ This plugin adds two new filters to jobs with type Bitbucket Team/Project:
 > With the use of the filters you can scan your whole organisation on Bitbucket Cloud, but only create jobs for repositories that match a particular project.
 
 [Bitbucket Filter Project Trait](https://plugins.jenkins.io/bitbucket-filter-project-trait/)
+
+### Jenkins Setup
+> Firstly, we need to install the necessary Jenkins plugins.
+
+> Git Parameter - **https://plugins.jenkins.io/git-parameter/** - adds git parameters to the Jenkins pipelines, you can use it to specify the branch to check in or any other things used in the Jenkins pipeline.
+
+> Build Authorization Token Root Plugin - **https://plugins.jenkins.io/build-token-root/** - allows to use the build token for external builds.
+
+> Secondly, create a Jenkins Pipeline that checks out and builds the code.
+
+Afterwards, add branch as a parameter.
+
+1. Generate an authentication token and make sure you don’t share it.
+2. Add create your super simple pipeline that builds the branch or just print the hello world message.
+3. Now we are ready for the Bitbucket Server configuration.
+
+[How to integrate Bitbucket Server with Jenkins Pipelines](https://www.moveworkforward.com/blog/how-to-integrate-bitbucket-server-with-jenkins-pipelines)
+
+## Restart
+
+To restart Jenkins manually, you can use either of the following commands (by entering their URL in a browser):
+
+`(jenkins_url)/safeRestart` - Allows all running jobs to complete. New jobs will remain in the queue to run after the restart is complete.
+
+`(jenkins_url)/restart` - Forces a restart without waiting for builds to complete.
+
+[How to restart Jenkins manually?](https://stackoverflow.com/questions/8072700/how-to-restart-jenkins-manually)
