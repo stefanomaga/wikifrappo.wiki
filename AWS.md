@@ -288,6 +288,54 @@ Let’s create the config for DynamoDB. In the configuration, you need to create
 
     }
 
+## Entity
+
+Let’s create a class that will store information about a track:
+
+    package com.example.awssoundservice.model;
+
+    import software.amazon.awssdk.services.dynamodb.model.AttributeValue;
+
+    import java.util.List;
+    import java.util.Map;
+
+    public record Track(
+            String uid, // unique track identifier
+            String name, // track name
+            String fileKey, // unique track file key
+            String fileUrl // URL to download the track
+    ) {
+        // Data mapping from DynamoDB values to a Track object
+        public static Track from(Map<String, AttributeValue> valueMap) {
+            return new Track(
+                    valueMap.get("uid").s(),
+                    valueMap.get("name").s(),
+                    valueMap.get("fileKey").s(),
+                    valueMap.get("fileUrl").s()
+            );
+        }
+
+        public static List<Track> fromList(List<Map<String, AttributeValue>> valueMaps) {
+            return valueMaps.stream().map(Track::from).toList();
+        }
+
+        // Data mapping from a Track object to DynamoDB values
+        public Map<String, AttributeValue> toMap() {
+            return Map.of(
+                    "uid", AttributeValue.builder().s(this.uid).build(),
+                    "name", AttributeValue.builder().s(this.name).build(),
+                    "fileKey", AttributeValue.builder().s(this.fileKey).build(),
+                    "fileUrl", AttributeValue.builder().s(this.fileUrl).build()
+            );
+        }
+    }
+
+> The library we use for DynamoDB represents data as a Map. 
+> The map key is the column name, the value of the column is stored in an object of the **AttributeValue** class. 
+> For simplicity, only the String type is used here.
+
+> Detailed information about what data can be stored in **AttributeValue** can be found here **https://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_AttributeValue.html**.
+
 ## S3 Client Config
 
 And we will also create an asynchronous S3 client:
