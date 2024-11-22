@@ -83,6 +83,15 @@ Follow these steps to write data to the Music table using the DynamoDB console.
 
 [Step 2: Write data to a DynamoDB table](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/getting-started-step-2.html)
 
+## Service Endpoints
+
+**DynamoDB**
+Newer versions of the AWS SDK connect to Amazon DynamoDB using the AWS-account-based endpoints listed below. For more information, see **Account-based endpoints**.
+
+Asia Pacific (Sydney) | ap-southeast-2 | dynamodb.ap-southeast-2.amazonaws.com account-id.ddb.ap-southeast-2.amazonaws.com | HTTP and HTTPS
+
+[Amazon DynamoDB endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/ddb.html)
+
 # S3
 
 ## Web Applications
