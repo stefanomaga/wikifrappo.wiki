@@ -434,6 +434,18 @@ The code of the utility is below:
 
     }
 
+## File Response
+
+Information about the uploaded file is saved in the intermediate **FileResponse** object.
+
+    package com.example.awssoundservice.response;
+
+    public record FileResponse (
+            String fileKey,
+            String fileUrl
+    ) {
+    }
+
 ## AWS SDK Utils
 
 We also used a utility to check the response from AWS. 
