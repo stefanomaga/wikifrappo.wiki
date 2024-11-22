@@ -377,6 +377,41 @@ The code of the utility is below:
 
     }
 
+## AWS SDK Utils
+
+We also used a utility to check the response from AWS. 
+This utility throws an exception if we receive an unsuccessful response.
+
+    package com.example.awssoundservice.common.utils;
+
+    import software.amazon.awssdk.core.SdkResponse;
+
+    import java.text.MessageFormat;
+
+    public class AwsSdkUtils {
+
+        public static boolean isErrorSdkHttpResponse(SdkResponse sdkResponse) {
+            return sdkResponse.sdkHttpResponse() == null || !sdkResponse.sdkHttpResponse().isSuccessful();
+        }
+
+        public static void checkSdkResponse(SdkResponse sdkResponse) {
+            if (AwsSdkUtils.isErrorSdkHttpResponse(sdkResponse)){
+                if (Objects.nonNull(sdkResponse.sdkHttpResponse())) {
+                    throw new IllegalStateException(
+                            MessageFormat.format(
+                                    "{0} - {1}",
+                                    sdkResponse.sdkHttpResponse().statusCode(),
+                                    sdkResponse.sdkHttpResponse().statusText()
+                            )
+                    );    
+                } else {
+                    throw new IllegalStateException("Unknown error in AWS SDK");
+                }
+            }
+        }
+
+    }
+
 ## ReST API
 
 Now let’s write the REST API:
