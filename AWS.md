@@ -99,3 +99,7 @@ You can then interact with your pages from the bucket as if they were hosted on 
 
 > A benefit of hosting your page in S3 is the potential to use the Amazon CloudFront delivery service. 
 > This is an Amazon web service that hosts your content on various servers around the world, optimizing your file delivery speed among geographically dispersed users.
+
+## Create Website
+
+[Create Website Using Amazon S3 Bucket | AWS Cloud Practitioner Series](https://www.youtube.com/watch?v=v_8GcKZNFYM)
