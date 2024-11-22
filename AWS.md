@@ -336,6 +336,15 @@ Let’s create a class that will store information about a track:
 
 > Detailed information about what data can be stored in **AttributeValue** can be found here **https://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_AttributeValue.html**.
 
+## Create or Update Request
+
+We will also create a small class to represent the request to create and update a track:
+
+    package com.example.awssoundservice.request;
+
+    public record TrackCreateOrUpdateRequest(String name) {
+    }
+
 ## S3 Client Config
 
 And we will also create an asynchronous S3 client:
