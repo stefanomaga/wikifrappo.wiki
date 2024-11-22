@@ -127,3 +127,107 @@ You can then interact with your pages from the bucket as if they were hosted on 
 5. Click **Show Access Key** to have it displayed on the screen. Note, that you can download it to your machine as a file and open it whenever needed. To download it, just click the **Download Key** File button. **Attention!** If you do not write down the key or download the key file to your computer before you press "Close" or "Cancel" you will not be able to retrieve the AWS secret access key in future. Then you'll have to delete the keys which you created and start to create new keys.
 
 [How to Find Your AWS Access Key ID and Secret Access Key](https://www.msp360.com/resources/blog/how-to-find-your-aws-access-key-id-and-secret-access-key/)
+
+# Spring WebFlux 
+
+## Maven
+We will use Spring Boot 3.3.3 and Maven. The full pom.xml setup is below:
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+     <modelVersion>4.0.0</modelVersion>
+     <parent>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter-parent</artifactId>
+      <version>3.3.3</version>
+      <relativePath/> <!-- lookup parent from repository -->
+     </parent>
+     <groupId>com.example</groupId>
+     <artifactId>aws-sound-service</artifactId>
+     <version>0.0.1-SNAPSHOT</version>
+     <name>aws-sound-service</name>
+     <description>aws-sound-service</description>
+     <properties>
+      <java.version>21</java.version>
+     </properties>
+     <dependencyManagement>
+      <dependencies>
+       <dependency>
+        <groupId>software.amazon.awssdk</groupId>
+        <artifactId>bom</artifactId>
+        <version>2.27.22</version>
+        <type>pom</type>
+        <scope>import</scope>
+       </dependency>
+      </dependencies>
+     </dependencyManagement>
+     <dependencies>
+      <!-- Spring dependencies -->
+      <dependency>
+       <groupId>org.springframework.boot</groupId>
+       <artifactId>spring-boot-starter</artifactId>
+      </dependency>
+      <dependency>
+       <groupId>org.springframework.boot</groupId>
+       <artifactId>spring-boot-starter-webflux</artifactId>
+      </dependency>
+      <!-- Depenency to work with DynamoDB -->
+      <dependency>
+       <groupId>software.amazon.awssdk</groupId>
+       <artifactId>dynamodb</artifactId>
+      </dependency>
+      <!-- Depenencies to work with S3 -->
+      <dependency>
+       <groupId>software.amazon.awssdk</groupId>
+       <artifactId>s3</artifactId>
+      </dependency>
+      <dependency>
+       <groupId>software.amazon.awssdk</groupId>
+       <artifactId>netty-nio-client</artifactId>
+      </dependency>
+      <!-- OpenAPI dependency -->
+      <dependency>
+       <groupId>org.springdoc</groupId>
+       <artifactId>springdoc-openapi-starter-webflux-ui</artifactId>
+       <version>2.3.0</version>
+      </dependency>
+
+      <dependency>
+       <groupId>org.projectlombok</groupId>
+       <artifactId>lombok</artifactId>
+       <optional>true</optional>
+      </dependency>
+      <dependency>
+       <groupId>org.springframework.boot</groupId>
+       <artifactId>spring-boot-starter-test</artifactId>
+       <scope>test</scope>
+      </dependency>
+      <dependency>
+       <groupId>io.projectreactor</groupId>
+       <artifactId>reactor-test</artifactId>
+       <scope>test</scope>
+      </dependency>
+     </dependencies>
+
+     <build>
+      <plugins>
+       <plugin>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-maven-plugin</artifactId>
+        <configuration>
+         <excludes>
+          <exclude>
+           <groupId>org.projectlombok</groupId>
+           <artifactId>lombok</artifactId>
+          </exclude>
+         </excludes>
+        </configuration>
+       </plugin>
+      </plugins>
+     </build>
+
+    </project>
+
+
+[Spring WebFlux + DynamoDB + S3](https://medium.com/@sergiusac/spring-webflux-dynamodb-s3-a30ee3b29a6a)
