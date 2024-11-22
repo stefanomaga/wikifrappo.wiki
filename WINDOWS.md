@@ -251,3 +251,12 @@ TO
 
 [How to Install Jenkins on Windows](https://www.youtube.com/watch?v=XuMrEDA8cAI)
 
+## REACT
+
+> This could be due to the current user having an undefined `ExecutionPolicy`.
+
+In PowerShell as Administrator, you could try the following:
+
+    Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Unrestricted
+
+[ps1 cannot be loaded because running scripts is disabled on this system](https://stackoverflow.com/questions/41117421/ps1-cannot-be-loaded-because-running-scripts-is-disabled-on-this-system)
