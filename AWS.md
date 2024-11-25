@@ -123,6 +123,10 @@ You can then interact with your pages from the bucket as if they were hosted on 
 
 [AWS How to Launch an EC2 instance? - Step by Step tutorial (Part-4)](https://www.youtube.com/watch?v=2zeoNC4cdTA)
 
+## Java JDK
+
+[How to download install and configure Java jdk 21 on Amazon Linux 2022/2023 | 2024 updated](https://www.youtube.com/watch?app=desktop&v=1K2W_RNxh3Y)
+
 ## Deploy
 
 ### Install Java & Deploy App
