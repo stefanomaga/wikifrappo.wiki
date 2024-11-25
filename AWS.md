@@ -209,6 +209,10 @@ Enter `yes`.
 
 [Connection timed out when i try connect to EC2 via SSH on port 22 from my machine](https://stackoverflow.com/questions/78110128/connection-timed-out-when-i-try-connect-to-ec2-via-ssh-on-port-22-from-my-machin)
 
+# ACM
+
+[How can I configure ACM certificates for my website hosted on an EC2 instance?](https://www.youtube.com/watch?v=5cEPIWrWuXo)
+
 # Root Access Key
 
 **How to Retrieve Root Access Keys**
@@ -219,6 +223,40 @@ Enter `yes`.
 5. Click **Show Access Key** to have it displayed on the screen. Note, that you can download it to your machine as a file and open it whenever needed. To download it, just click the **Download Key** File button. **Attention!** If you do not write down the key or download the key file to your computer before you press "Close" or "Cancel" you will not be able to retrieve the AWS secret access key in future. Then you'll have to delete the keys which you created and start to create new keys.
 
 [How to Find Your AWS Access Key ID and Secret Access Key](https://www.msp360.com/resources/blog/how-to-find-your-aws-access-key-id-and-secret-access-key/)
+
+# CloudFront
+
+**Require HTTPS for custom origins**
+> The following procedure explains how to configure CloudFront to use HTTPS to communicate with an Elastic Load Balancing load balancer, an Amazon EC2 instance, or another custom origin. 
+> For information about using the CloudFront API to update a distribution, see **UpdateDistribution** in the Amazon CloudFront API Reference.
+
+**To configure CloudFront to require HTTPS between CloudFront and your custom origin**
+1. Sign in to the AWS Management Console and open the CloudFront console at **https://console.aws.amazon.com/cloudfront/v4/home**.
+2. In the top pane of the CloudFront console, choose the ID for the distribution that you want to update.
+3. On the **Behaviors** tab, select the origin that you want to update, and then choose **Edit**.
+4. Update the following settings:
+
+    a. **Origin Protocol Policy**
+    
+        i. HTTPS Only – CloudFront uses only HTTPS to communicate with your custom origin.
+
+        ii. Match Viewer – CloudFront communicates with your custom origin using HTTP or HTTPS, depending on the protocol of the viewer request. For example, if you choose Match Viewer for Origin Protocol Policy and the viewer uses HTTPS to request an object from CloudFront, CloudFront also uses HTTPS to forward the request to your origin. Choose Match Viewer only if you specify **Redirect HTTP to HTTPS** or HTTPS Only for Viewer Protocol Policy. CloudFront caches the object only once even if viewers make requests using both HTTP and HTTPS protocols.
+
+    b. **Origin SSL Protocols**
+        
+        Choose the **Origin SSL Protocols** for the applicable origins in your distribution. The SSLv3 protocol is less secure, so we recommend that you choose SSLv3 only if your origin doesn’t support TLSv1 or later. The TLSv1 handshake is both backwards and forwards compatible with SSLv3, but TLSv1.1 and later are not. When you choose SSLv3, CloudFront only sends SSLv3 handshake requests.
+
+5. Choose **Save changes**.
+6. Repeat steps 3 through 5 for each additional origin that you want to require HTTPS for between CloudFront and your custom origin.
+7. Confirm the following before you use the updated configuration in a production environment:
+
+    * The path pattern in each cache behavior applies only to the requests that you want viewers to use HTTPS for.
+
+    * The cache behaviors are listed in the order that you want CloudFront to evaluate them in. For more information, see **Path pattern**.
+
+    * The cache behaviors are routing requests to the origins that you changed the Origin Protocol Policy for.
+
+[Require HTTPS for communication between CloudFront and your custom origin](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/using-https-cloudfront-to-custom-origin.html#using-https-cloudfront-to-origin-distribution-setting)
 
 # Spring WebFlux 
 
