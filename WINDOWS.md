@@ -249,7 +249,34 @@ TO
 
 ## JENKINS
 
+### Install
+
 [How to Install Jenkins on Windows](https://www.youtube.com/watch?v=XuMrEDA8cAI)
+
+### Pipeline
+
+> The main cause looks like the `sh` step is not supported on the Windows. 
+> You may use `bat` or install `Cygwin` for instance.
+
+Nevertheless two solutions were proposed in the previous link, suggesting you to do the following steps :
+
+1. Install **git-bash**
+2. Ensure the Git\bin folder (i.e.: `C:\Program Files\Git\bin`) is in the global search path, in order for Jenkins to find sh.exe
+3. Make nohup available for Jenkins, doing the following in git-bash (adapt your paths accordingly):
+
+    * mklink "C:\Program Files\Git\bin\nohup.exe" "C:\Program Files\git\usr\bin\nohup.exe"
+    * mklink "C:\Program Files\Git\bin\msys-2.0.dll" "C:\Program Files\git\usr\bin\msys-2.0.dll"
+    * mklink "C:\Program Files\Git\bin\msys-iconv-2.dll" "C:\Program Files\git\usr\bin\msys-iconv-2.dll"
+    * mklink "C:\Program Files\Git\bin\msys-intl-8.dll" "C:\Program Files\git\usr\bin\msys-intl-8.dll"
+
+Depending on your installation you may have to use these paths :
+
+* mklink "C:\Program Files\Git\cmd\nohup.exe" "C:\Program Files\git\usr\bin\nohup.exe"
+* mklink "C:\Program Files\Git\cmd\msys-2.0.dll" "C:\Program Files\git\usr\bin\msys-2.0.dll"
+* mklink "C:\Program Files\Git\cmd\msys-iconv-2.dll" "C:\Program Files\git\usr\bin\msys-iconv-2.dll"
+* mklink "C:\Program Files\Git\cmd\msys-intl-8.dll" "C:\Program Files\git\usr\bin\msys-intl-8.dll"
+
+[Jenkins pipeline sh fail with "cannot run program nohup" on windows](https://stackoverflow.com/questions/45140614/jenkins-pipeline-sh-fail-with-cannot-run-program-nohup-on-windows)
 
 ## REACT
 
