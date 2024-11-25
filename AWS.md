@@ -294,7 +294,43 @@ Enter `yes`.
 
 # ALB
 
+## Load Balancer
+
 [Lesson 1 : How to secure AWS ALB with HTTPS & self-signed certificate?](https://www.youtube.com/watch?v=31DQYltELg8)
+
+## Lambda Function
+
+**Respond to the load balancer**
+> The response from your Lambda function must include the Base64 encoding status, status code, and headers. 
+> You can omit the body.
+
+> To include a binary content in the body of the response, you must Base64 encode the content and set `isBase64Encoded` to true. 
+> The load balancer decodes the content to retrieve the binary content and sends it to the client in the body of the HTTP response.
+
+> The load balancer does not honor hop-by-hop headers, such as `Connection` or `Transfer-Encoding`. 
+> You can omit the Content-Length header because the load balancer computes it before sending responses to clients.
+
+The following is an example response from a nodejs based Lambda function.
+
+    {
+        "isBase64Encoded": false,
+        "statusCode": 200,
+        "statusDescription": "200 OK",
+        "headers": {
+            "Set-cookie": "cookies",
+            "Content-Type": "application/json"
+        },
+        "body": "Hello from Lambda (optional)"
+    }
+
+For Lambda function templates that work with Application Load Balancers, see **application-load-balancer-serverless-app** on github. 
+Alternatively, open the **Lambda console**, choose **Applications**, **Create a application**, and select one of the following from the AWS Serverless Application Repository:
+
+* ALB-Lambda-Target-UploadFiletoS3
+* ALB-Lambda-Target-BinaryResponse
+* ALB-Lambda-Target-WhatisMyIP
+
+[Use Lambda functions as targets of an Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/lambda-functions.html#respond-to-load-balancer)
 
 # Spring WebFlux 
 
