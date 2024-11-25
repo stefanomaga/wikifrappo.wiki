@@ -236,6 +236,57 @@ In this example, we allow only `http://localhost:9000/` to send cross-origin req
 
 [Enabling Cross Origin Requests for a RESTful Web Service](https://spring.io/guides/gs/rest-service-cors)
 
+## HTTPS
+
+### Self-Signed Certificate
+
+**Create Self-Signed Certificate**
+> Before creating SSL Certificate first let's know what is SSL?
+> When communication occurs between client and server i.e. two-way communication, then companies or organizations need to add SSL certificates to their websites to secure online transactions and to keep customer's data private. 
+> If you want to know more about SSL refer to this article **SSL Certificate**.
+
+Java Command to create self-signed certificate is given below:
+
+    keytool -genkey -alias <alias> -storetype <storetype> -keyalg <keyalg> -keysize <keysize> -keystore <keystore> -validity <validity>
+
+To create self-signed certificate, JDK comes under the process. 
+If JDK is installed in the system, then the system already has keytool available. 
+There is a certificate management utility keytool in JVM which is used to create self-signed certificate. 
+Below is the Java code to create SSL Certificate:
+
+    keytool -genkey -alias tomcat -storetype PKCS12 -keyalg RSA -keysize 2048 
+    -keystore keystore.p12  -validity 3650
+    Enter keystore password:
+       Re-enter new password:
+       What is your first and last name?
+        [Unknown]: ABC DEF
+       What is the name of your organizational unit?
+        [Unknown]: GFG
+       What is the name of your organization?
+        [Unknown]: Geeksforgeeks
+       What is the name of your City or Locality?
+        [Unknown]: Noida
+       What is the name of your State or Province?
+        [Unknown]: Uttar Pradesh
+       What is the two-letter country code for this unit?
+        [Unknown]: IN
+       Is CN = ABC DEF, OU= GFG, O = Geeksforgeeks, L = Noida, ST = Uttar Pradesh, C = IN correct?
+       [no]: yes
+
+Let us look at the commands below that we have written above:
+
+* genkey: generates keypair
+* alias: alias name for the item
+* storetype: type of the keystore
+* keyalg: algorithm to generate keypair
+* keysize: size of the key
+* keystore: name of the keystore
+* validity: number of days validity
+
+> After Executing this we will get a keystore containing SSL/TLS certificate.
+
+[    How to Enable HTTPs in Spring Boot Application?](https://www.geeksforgeeks.org/how-to-enable-https-in-spring-boot-application/)
+
 ## Favicon
 
 For me it was `th:href="@{/favicon.ico}"` to resolve `/src/main/resources/static/favicon.ico`
