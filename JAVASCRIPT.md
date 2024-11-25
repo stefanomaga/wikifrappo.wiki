@@ -795,6 +795,42 @@ This will prevent the “Objects Are Not Valid as a React Child” error from oc
 
 [How To Fix the “Objects Are Not Valid as a React Child” Error](https://kinsta.com/knowledgebase/objects-are-not-valid-as-a-react-child/)
 
+### Rendering Arrays
+
+**Rendering Arrays Correctly With the map() Method**
+> Another common cause of the error is incorrect usage of arrays in React. 
+> If you try to render an array directly as a child element, you will trigger the “Objects Are Not Valid as a React Child” error.
+
+Instead, you should use the `map()` method to convert each item in the array to a valid React child element.
+
+    export default function App() {
+        const students = [
+            { name: 'John Doe', age: 12 },
+            { name: 'Jane Doe', age: 14 },
+        ];
+        const locale = {
+            state: 'Florida',
+            country: 'USA',
+        };
+        return (
+            <>
+                {students.map((student, index) => (
+                    <div key={index}>
+                        <span>{student.name}</span>
+                        <span>{student.age}</span>
+                    </div>
+                ))}
+                <div>
+                    {locale.state}, {locale.country}
+                </div>
+            </>
+        );
+    }
+
+In this code, we use the `map()` method to iterate over the `students` array and convert each element into a `div` containing the student’s name and age. We also add a key prop to each child element to optimize rendering performance.
+
+[How To Fix the “Objects Are Not Valid as a React Child” Error](https://kinsta.com/knowledgebase/objects-are-not-valid-as-a-react-child/)
+
 ## NPM
 
 ### Error [\AppData\Roaming\npm]
