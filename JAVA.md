@@ -206,6 +206,36 @@ Because **Jackson 2** is on the classpath, Spring’s `MappingJackson2HttpMessag
 
 [Building a RESTful Web Service](https://spring.io/guides/gs/rest-service)
 
+## CORS
+
+**Controller Method CORS Configuration**
+So that the RESTful web service will include CORS access control headers in its response, you have to add a `@CrossOrigi`n annotation to the handler method, as the following listing (from `src/main/java/com/example/restservicecors/GreetingController.java`) shows:
+
+	@CrossOrigin(origins = "http://localhost:9000")
+	@GetMapping("/greeting")
+	public Greeting greeting(@RequestParam(required = false, defaultValue = "World") String name) {
+		System.out.println("==== get greeting ====");
+		return new Greeting(counter.incrementAndGet(), String.format(template, name));
+
+This `@CrossOrigin` annotation enables cross-origin resource sharing only for this specific method. 
+By default, its allows all origins, all headers, and the HTTP methods specified in the `@RequestMapping` annotation. 
+Also, a `maxAge` of 30 minutes is used. 
+You can customize this behavior by specifying the value of one of the following annotation attributes:
+
+* `origins`
+* `originPatterns`
+* `methods`
+* `allowedHeaders`
+* `exposedHeaders`
+* `allowCredentials`
+* `maxAge`
+
+In this example, we allow only `http://localhost:9000/` to send cross-origin requests.
+
+> You can also add the `@CrossOrigin` annotation at the controller class level as well, to enable CORS on all handler methods of this class.
+
+[Enabling Cross Origin Requests for a RESTful Web Service](https://spring.io/guides/gs/rest-service-cors)
+
 # SWING
 
 ## Import
@@ -823,3 +853,34 @@ A key difference between a traditional MVC controller and the RESTful web servic
 This code uses Spring [@RestController](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/bind/annotation/RestController.html) annotation, which marks the class as a controller where every method returns a domain object instead of a view. It is shorthand for including both @Controller and @ResponseBody.
 
 The Greeting object must be converted to JSON. Thanks to Spring’s HTTP message converter support, you need not do this conversion manually. Because [Jackson 2](https://github.com/FasterXML/jackson) is on the classpath, Spring’s [MappingJackson2HttpMessageConverter](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/http/converter/json/MappingJackson2HttpMessageConverter.html) is automatically chosen to convert the Greeting instance to JSON.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
