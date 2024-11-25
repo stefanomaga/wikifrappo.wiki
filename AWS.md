@@ -117,6 +117,16 @@ You can then interact with your pages from the bucket as if they were hosted on 
 
 [Deploy Your React Application to AWS S3](https://www.youtube.com/watch?v=lQLzKvYK2vI)
 
+# EC2
+
+## Access
+
+**Accessing Your Application**
+> Finally, navigate to your EC2 instance's public IP address or domain name followed by the port your application is running on (typically port 8080) in your web browser. 
+> You should see your Spring Boot application up and running, ready to greet you with a friendly "Hello, AWS!" message.
+
+[Deploying Spring Boot Applications with AWS](https://www.linkedin.com/pulse/deploying-spring-boot-applications-aws-arjun-araneta-u3zec/)
+
 # Root Access Key
 
 **How to Retrieve Root Access Keys**
