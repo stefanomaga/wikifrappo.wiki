@@ -92,6 +92,17 @@ Afterwards, add branch as a parameter.
 
 [How to integrate Bitbucket Server with Jenkins Pipelines](https://www.moveworkforward.com/blog/how-to-integrate-bitbucket-server-with-jenkins-pipelines)
 
+## NodeJS
+
+**Adding Node.js to Jenkins**
+> Now that GitHub is completely configured we also need to set up the Node.js installation for Jenkins. 
+> To do this go to `Manage Jenkins -> Global Tool Configuration` and scroll a bit down to the NodeJS section. 
+> The NodeJS plugin that we installed earlier allows you to install and manage different versions of Node.js and use those different versions when you're building apps. 
+> You can add a new Node.js installation and if you keep the box `install from nodejs.org` selected you can choose the version that you want to work with.
+> As soon as you hit Save it will install your new version.
+
+[Continuous Integration and Deployment with Jenkins and Node.js](https://community.tibco.com/articles/37_tibco-platform/40_integration/continuous-integration-and-deployment-jenkins-and-nodejs/#Adding_Nodejs_Jenkins)
+
 ## Restart
 
 To restart Jenkins manually, you can use either of the following commands (by entering their URL in a browser):
