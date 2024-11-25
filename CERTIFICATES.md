@@ -1,4 +1,4 @@
-# PKCS#12
+# Read: PKCS#12
 
 **View PKCS#12 Information on Screen**
 To dump all of the information in a PKCS#12 file to the screen in **PEM format**, use this command:
@@ -25,3 +25,13 @@ OpenSSL will output any certificates and private keys in the file to the screen:
     armh3HZUfan2Hb64YD0tjLMca/PC+sKAZu28gB/3HQRHIFugvh6RO3bIoorl0jUg
     1Ml2r83++biS0HL6JdcwuuUF
     -----END PRIVATE KEY-----
+
+# Create: Key & Crt
+
+edit: added fixed commands:
+
+    openssl pkcs12 -in filename.pfx -nocerts -out filename.key
+
+    openssl pkcs12 -in filename.pfx -clcerts -nokeys -out filename.crt 
+
+[Generate .key and .crt from PKCS12 file?](https://serverfault.com/questions/413832/generate-key-and-crt-from-pkcs12-file)
