@@ -125,6 +125,17 @@ You can then interact with your pages from the bucket as if they were hosted on 
 
 ## Deploy
 
+### Build App
+
+**Building Your Application**
+Next, let's build our Spring Boot application. 
+Open a terminal window and navigate to your project's root directory. 
+Run the following Maven command to build a JAR file:
+
+    mvn clean package
+
+> This command compiles your code, runs tests, and packages everything into a JAR file located in the target directory.
+
 ### Install Java & Deploy App
 
 **Installing Java and Deploying the Application**
