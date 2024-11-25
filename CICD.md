@@ -119,7 +119,7 @@ You can set `yarn` as a installable dependency in the node tool configuration.
 
 ## AWS
 
-## Manual
+### Manual
 
 **Upload To AWS S3**
 > We reference to document of Pipeline: AWS Steps(**https://github.com/jenkinsci/pipeline-aws-plugin**). 
@@ -174,7 +174,7 @@ Here are what i’m used:
 
 ### Example
 
-Detailed steps:
+**Detailed steps:**
 
 1. Install Pipeline AWS Plugin. Go to Manage Jenkins -> Manage Plugins -> Available tab -> Filter by 'Pipeline AWS'. Install the plugin.
 2. Add Credentials as per your environment. Example here: Jenkins > Credentials > System > Global credentials (unrestricted) -> Add Kind = AWS Credentials and add your AWS credentials Note the ID
@@ -198,6 +198,56 @@ Detailed steps:
         }
 
 [Jenkins pipeline: how to upload artifacts with s3 plugin](https://stackoverflow.com/questions/42074736/jenkins-pipeline-how-to-upload-artifacts-with-s3-plugin)
+
+### Summary
+
+> In this project, we will upload a file to AWS s3 using Jenkins. For this project, you should have your AWS user access key ready for programmatic access.
+
+So Now Let's start
+
+1. Navigate to your Jenkins - x.x.x.x:8080 URL and Click "Manage Jenkins"
+2. First You have to install a plugin - `Pipeline: AWS Steps`. for this Click on manage plugin then available plugin search and install it.
+3. As you can see mine is already installed. after installing go to the dashboard.
+4. Click "Manage Jenkins"
+5. Click "manage credentials" here we will integrate aws with Jenkins.
+6. Click below down arrow for adding new credentials
+7. Click "Add credentials"
+8. Select kind - AWS credentials option
+9. You can give any id name. but note it somewhere because it will be used in the pipeline code as below. give some cool description
+    
+    credentials: 'jenkins-test'
+
+10. Enter your access key and secret key. then click on create button.
+11. Go to "Dashboard". Now we have to create a new bucket in AWS account so that we can upload a new file. go to S3
+12. Click "Create bucket"
+13. choose your region and give a unique name to your bucket. copy somewhere bucket name, we will use it later.
+14. keep all default option
+15. Click "Create bucket"
+16. My bucket name is testing-jenkins123
+17. Now we will create a pipeline Click "New Item"
+18. Give a name, select pipeline then click ok
+19. Scroll down to pipeline section.
+20. **Paste below pipeline code but change some information - like credentials, region and bucket name. then click Save**
+
+    pipeline{
+        agent any
+
+        stages{
+            stage("Aws test credentials"){
+                steps{
+                    withAWS(credentials: 'your-id-name', region: 'your-region'){
+                        sh 'echo "Hello DevOps" > hello.txt'
+                        s3Upload (acl: 'Private' , bucket: 'your-bucket-name' , file: 'hello.txt')
+                        s3Download(file:'downloaded.txt', bucket:'your-bucket-name', path:'hello.txt',force:true) 
+                        sh "cat downloaded.txt"
+
+                    }
+                }
+            }
+        }
+    }
+
+[Jenkins Project: Upload file to s3](https://inilesh.hashnode.dev/jenkins-project-upload-file-to-s3)
 
 ## Restart
 
