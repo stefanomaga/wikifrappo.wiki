@@ -94,6 +94,8 @@ Afterwards, add branch as a parameter.
 
 ## NodeJS
 
+### Plugin
+
 **Adding Node.js to Jenkins**
 > Now that GitHub is completely configured we also need to set up the Node.js installation for Jenkins. 
 > To do this go to `Manage Jenkins -> Global Tool Configuration` and scroll a bit down to the NodeJS section. 
@@ -102,6 +104,18 @@ Afterwards, add branch as a parameter.
 > As soon as you hit Save it will install your new version.
 
 [Continuous Integration and Deployment with Jenkins and Node.js](https://community.tibco.com/articles/37_tibco-platform/40_integration/continuous-integration-and-deployment-jenkins-and-nodejs/#Adding_Nodejs_Jenkins)
+
+### Yarn
+
+You can set `yarn` as a installable dependency in the node tool configuration.
+
+> After defining the **NodeJS** tool, you can declare which global packages you want to install.
+
+> You will find it in the Global Tool Configuration menu in the Manage Jenkins section.
+
+> Each time your pipeline's is builded, the tool will provide a **NodeJS** environment with yarn installed.
+
+[How to enable Yarn for Jenkinsfile Pipeline syntax?](https://stackoverflow.com/questions/51531027/how-to-enable-yarn-for-jenkinsfile-pipeline-syntax)
 
 ## Restart
 
