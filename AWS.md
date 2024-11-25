@@ -292,6 +292,10 @@ Enter `yes`.
 
 [How do I use CloudFront to serve HTTPS requests for my Amazon S3 bucket?](https://www.youtube.com/watch?v=9Yzv8JmiSks)
 
+# ALB
+
+[Lesson 1 : How to secure AWS ALB with HTTPS & self-signed certificate?](https://www.youtube.com/watch?v=31DQYltELg8)
+
 # Spring WebFlux 
 
 ## Maven
