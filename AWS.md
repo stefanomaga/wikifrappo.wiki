@@ -203,6 +203,12 @@ Enter `yes`.
 
 [Transfer files to a Linux instance using SCP](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/linux-file-transfer-scp.html)
 
+## SSH
+
+> Everything was fine in the AWS configuration, I just had to change the port in the security group to another (port 22 is blocked by default in some cases) and within EC2 I edited the configuration regarding the port, restarted the service and connected successfully.
+
+[Connection timed out when i try connect to EC2 via SSH on port 22 from my machine](https://stackoverflow.com/questions/78110128/connection-timed-out-when-i-try-connect-to-ec2-via-ssh-on-port-22-from-my-machin)
+
 # Root Access Key
 
 **How to Retrieve Root Access Keys**
