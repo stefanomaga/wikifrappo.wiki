@@ -226,6 +226,8 @@ Enter `yes`.
 
 # CloudFront
 
+## HTTPS
+
 **Require HTTPS for custom origins**
 > The following procedure explains how to configure CloudFront to use HTTPS to communicate with an Elastic Load Balancing load balancer, an Amazon EC2 instance, or another custom origin. 
 > For information about using the CloudFront API to update a distribution, see **UpdateDistribution** in the Amazon CloudFront API Reference.
@@ -257,6 +259,16 @@ Enter `yes`.
     * The cache behaviors are routing requests to the origins that you changed the Origin Protocol Policy for.
 
 [Require HTTPS for communication between CloudFront and your custom origin](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/using-https-cloudfront-to-custom-origin.html#using-https-cloudfront-to-origin-distribution-setting)
+
+## Redirect
+
+> You need to have your content being distributed by Cloudfront. So the content from your S3 bucket will go through Cloudfront before being served. 
+> You can find info about how to do it here: **Using CloudFront with Amazon S3**
+
+> Then, for the second part, to have all your data served with https, do the following: Go to CloudFront > Your distribution > behaviour tab > select the first element of the list and click Edit. 
+> Then you should be able to see an option for redirecting http to https.
+
+[How to redirect HTTP to HTTPS using S3, Cloudfront, and Route 53 using naked domains?](https://stackoverflow.com/questions/41710718/how-to-redirect-http-to-https-using-s3-cloudfront-and-route-53-using-naked-dom)
 
 # Spring WebFlux 
 
