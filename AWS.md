@@ -139,6 +139,11 @@ Now, transfer your JAR file to the EC2 instance using SCP or any preferred metho
 
 > Replace your-application.jar with the name of your JAR file.
 
+### Security Groups
+
+**Configuring Security Groups**
+> To allow inbound traffic to your EC2 instance, configure the security group associated with your instance to allow inbound traffic on port 8080 (or the port your application is running on) from anywhere (0.0.0.0/0).
+
 ### Access App
 
 **Accessing Your Application**
