@@ -209,6 +209,18 @@ Enter `yes`.
 
 [Connection timed out when i try connect to EC2 via SSH on port 22 from my machine](https://stackoverflow.com/questions/78110128/connection-timed-out-when-i-try-connect-to-ec2-via-ssh-on-port-22-from-my-machin)
 
+## RUN
+
+> Keep the application running after closing the terminal: 
+> By default, when you close the SSH session or terminal, the application running in the foreground will terminate. 
+> To keep it running, you can use tools like `nohup` or `screen`.
+
+* Using `nohup`: Run the JAR file with nohup and redirect the output to a log file. This will detach the process from the current session.
+
+    nohup java -jar file.jar > application.log &
+
+[how to deploy a spring jar file on amazon ec2 instance so it can run even we close the terminal?](https://medium.com/@intruder2021/how-to-deploy-a-spring-jar-file-on-amazon-ec2-instance-so-it-can-run-even-we-close-the-terminal-2aa0efa09ac8)
+
 # ACM
 
 [How can I configure ACM certificates for my website hosted on an EC2 instance?](https://www.youtube.com/watch?v=5cEPIWrWuXo)
