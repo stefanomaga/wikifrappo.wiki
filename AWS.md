@@ -123,10 +123,6 @@ You can then interact with your pages from the bucket as if they were hosted on 
 
 [AWS How to Launch an EC2 instance? - Step by Step tutorial (Part-4)](https://www.youtube.com/watch?v=2zeoNC4cdTA)
 
-## Java JDK
-
-[How to download install and configure Java jdk 21 on Amazon Linux 2022/2023 | 2024 updated](https://www.youtube.com/watch?app=desktop&v=1K2W_RNxh3Y)
-
 ## Deploy
 
 ### Install Java & Deploy App
@@ -150,6 +146,46 @@ Now, transfer your JAR file to the EC2 instance using SCP or any preferred metho
 > You should see your Spring Boot application up and running, ready to greet you with a friendly "Hello, AWS!" message.
 
 [Deploying Spring Boot Applications with AWS](https://www.linkedin.com/pulse/deploying-spring-boot-applications-aws-arjun-araneta-u3zec/)
+
+## Java JDK
+
+[How to download install and configure Java jdk 21 on Amazon Linux 2022/2023 | 2024 updated](https://www.youtube.com/watch?app=desktop&v=1K2W_RNxh3Y)
+
+## SCP
+
+**To use SCP to transfer files between your computer and your instance**
+1. Determine the location of the source file on your computer and the destination path on the instance. In the following examples, the name of the private key file is `key-pair-name.pem`, the file to transfer is `my-file.txt`, the username for the instance is ec2-user, the public DNS name of the instance is `instance-public-dns-name`, and the IPv6 address of the instance is `instance-IPv6-address`.
+
+    * (Public DNS) To transfer a file to the destination on the instance, enter the following command from your computer.
+
+        `scp -i /path/key-pair-name.pem /path/my-file.txt ec2-user@instance-public-dns-name:path/`
+
+    * (IPv6) To transfer a file to the destination on the instance if the instance has an IPv6 address, enter the following command from your computer. The IPv6 address must be enclosed in square brackets (`[ ]`), which must be escaped (`\`).
+
+        `scp -i /path/key-pair-name.pem /path/my-file.txt ec2-user@\[instance-IPv6-address\]:path/`
+
+2. If you haven't already connected to the instance using SSH, you see a response like the following:
+
+    `The authenticity of host 'ec2-198-51-100-1.compute-1.amazonaws.com (10.254.142.33)' can't be established.`
+
+(Optional) You can optionally verify that the fingerprint in the security alert matches the instance fingerprint. For more information, see **(Optional) Get the instance fingerprint**.
+Enter `yes`.
+
+3. If the transfer is successful, the response is similar to the following:
+
+    `Warning: Permanently added 'ec2-198-51-100-1.compute-1.amazonaws.com' (RSA) to the list of known hosts.`
+
+4. To transfer a file in the other direction (from your Amazon EC2 instance to your computer), reverse the order of the host parameters. For example, you can transfer `my-file.txt` from your EC2 instance to the a destination on your local computer as `my-file2.txt`, as shown in the following examples.
+
+    * (Public DNS) To transfer a file to a destination on your computer, enter the following command from your computer.
+
+        `scp -i /path/key-pair-name.pem ec2-user@instance-public-dns-name:path/my-file.txt path/my-file2.txt`
+
+    * (IPv6) To transfer a file to a destination on your computer if the instance has an IPv6 address, enter the following command from your computer. The IPv6 address must be enclosed in square brackets (`[ ]`), which must be escaped (`\`).
+
+        `scp -i /path/key-pair-name.pem ec2-user@\[instance-IPv6-address\]:path/my-file.txt path/my-file2.txt`
+
+[Transfer files to a Linux instance using SCP](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/linux-file-transfer-scp.html)
 
 # Root Access Key
 
