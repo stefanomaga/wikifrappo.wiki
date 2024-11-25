@@ -117,6 +117,59 @@ You can set `yarn` as a installable dependency in the node tool configuration.
 
 [How to enable Yarn for Jenkinsfile Pipeline syntax?](https://stackoverflow.com/questions/51531027/how-to-enable-yarn-for-jenkinsfile-pipeline-syntax)
 
+## AWS
+
+**Upload To AWS S3**
+> We refference to document of Pipeline: AWS Steps(**https://github.com/jenkinsci/pipeline-aws-plugin**). 
+> We can see that the primary function are explained, while some arguments in method are not. 
+> So, Here is my practice and experience.
+
+In Job Step:
+
+1. `withAWS`:equals to login. The arguments below are used to login.
+
+    a. `region`: The AWS region
+
+    b. `credentials`: the credential we create early.
+
+2. `s3Upload`: uplaod file/ folder to AWS S3.
+
+    a. `file`: The file/folder name(in Jenkins workspace) you want to upload
+
+    b. `bucket`:The bucket name in AWS S3 you want to upload to
+
+    c. `path`: The path folder in the bucket you want to upload to(if not exist, a new folder will be created)
+
+In Post Job Step( means the job in step is done, no matter success or fail):
+
+1. if success: send the notification through **Teams WebHook**, contains commit id, s3 resource url.
+2. if fail: send the notification through **Teams WebHook**,
+
+The web-hook plugin `office365ConnectorSend` also provide some argument to use. 
+Here are what i’m used:
+
+1. `message`: The main message(content), which is compatible with html tag.
+2. `status`: The Status String
+3. `webhookUrl`: use teams to setup a Webhook for Jenkins, and you’ll get one url, copy and paste it here.
+
+    stage("Upload"){
+            steps{
+                    withAWS(region:"${region}", credentials:"${aws_credential}){
+                        s3Upload(file:"${TAG_NAME}", bucket:"${bucket}", path:"${TAG_NAME}/")
+                    }    
+            }
+            post {
+                    success{
+                        office365ConnectorSend message: "${notify_text}<br>commit id: ${commitId}", status:"Success Upload", webhookUrl:"${webHook_url}"
+                    }
+                    failure{
+                        office365ConnectorSend message: "Fail build,<br> see (<${env.BUILD_URL}>)", status:"Fail Upload", webhookUrl:"${webHook_url}"
+                    }
+            }
+    }
+
+[Build a Jenkins Pipeline to Upload Files to AWS S3](https://noahhsu.medium.com/jenkins-pipeline-practice-using-git-maven-docker-aws-s3-teams-4120dd64cbc4)
+
 ## Restart
 
 To restart Jenkins manually, you can use either of the following commands (by entering their URL in a browser):
