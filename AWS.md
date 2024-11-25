@@ -119,7 +119,23 @@ You can then interact with your pages from the bucket as if they were hosted on 
 
 # EC2
 
-## Access
+## Deploy
+
+### Install Java & Deploy App
+
+**Installing Java and Deploying the Application**
+Once your instance is up and running, SSH into it and install Java using the following commands:
+
+    sudo yum update -y
+    sudo yum install java-1.8.0-openjdk-devel -y
+
+Now, transfer your JAR file to the EC2 instance using SCP or any preferred method, and then execute the following command to run your Spring Boot application:
+
+    java -jar your-application.jar
+
+> Replace your-application.jar with the name of your JAR file.
+
+### Access App
 
 **Accessing Your Application**
 > Finally, navigate to your EC2 instance's public IP address or domain name followed by the port your application is running on (typically port 8080) in your web browser. 
