@@ -236,6 +236,12 @@ In this example, we allow only `http://localhost:9000/` to send cross-origin req
 
 [Enabling Cross Origin Requests for a RESTful Web Service](https://spring.io/guides/gs/rest-service-cors)
 
+## Favicon
+
+For me it was `th:href="@{/favicon.ico}"` to resolve `/src/main/resources/static/favicon.ico`
+
+[Spring Boot custom favicon.ico not showing](https://stackoverflow.com/questions/46302090/spring-boot-custom-favicon-ico-not-showing)
+
 # SWING
 
 ## Import
