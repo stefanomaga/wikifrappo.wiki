@@ -319,6 +319,18 @@ Let us know the SSL configuration below that we have added in application proper
 
 [    How to Enable HTTPs in Spring Boot Application?](https://www.geeksforgeeks.org/how-to-enable-https-in-spring-boot-application/)
 
+### Classpath
+
+Classpath includes what you have **inside** you resources dir.
+
+Try:
+
+    cert.file=classpath:cert.p12
+
+I'm assuming that you have standard maven catalog structure.
+
+[specify files in resources folder in spring application.properties file](https://stackoverflow.com/questions/32278204/specify-files-in-resources-folder-in-spring-application-properties-file)
+
 ## Favicon
 
 For me it was `th:href="@{/favicon.ico}"` to resolve `/src/main/resources/static/favicon.ico`
