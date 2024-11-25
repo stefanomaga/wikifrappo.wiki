@@ -285,6 +285,38 @@ Let us look at the commands below that we have written above:
 
 > After Executing this we will get a keystore containing SSL/TLS certificate.
 
+### Application Properties
+
+**Updating Application properties**
+To enable HTTPs we have to update the application.properties file in the project with explanation of important properties like keystore path and password etc. 
+Let us open **application.properties** file and define the following properties in the properties file.
+
+    server.port = 443
+    server.ssl.key-store = keystore.p12
+    server.ssl.key-store-password = geeksforgeeks
+    server.ssl.keyStoreType = PKCS12
+    server.ssl.keyAlias = tomcat 
+
+> Please refer to the below image if you are stuck somewhere.
+
+If we are using YAML file, then for application.yml file we can use the following code for the same.
+
+    server:
+       port: 443
+       ssl:
+          key-store: keystore.p12
+          key-store-password: geeksforgeeks
+          keyStoreType: PKCS12
+          keyAlias: tomcat
+
+Let us know the SSL configuration below that we have added in application property file above.
+
+* server.port: The port on which the application runs. Here we have used port 443 instead of using the default port 8080
+* server.ssl.key-store: This is the path to the keystore which contains the SSL Certificate.
+* server.ssl.key-store-password: password used to access the keystore.
+* server.ssl.keyStoreType: type of the keystore, it can be PKCS12 or any other keystore type.
+* server.ssl.keyAlias: alias used to identify the key.
+
 [    How to Enable HTTPs in Spring Boot Application?](https://www.geeksforgeeks.org/how-to-enable-https-in-spring-boot-application/)
 
 ## Favicon
