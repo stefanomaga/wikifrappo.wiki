@@ -119,8 +119,10 @@ You can set `yarn` as a installable dependency in the node tool configuration.
 
 ## AWS
 
+## Manual
+
 **Upload To AWS S3**
-> We refference to document of Pipeline: AWS Steps(**https://github.com/jenkinsci/pipeline-aws-plugin**). 
+> We reference to document of Pipeline: AWS Steps(**https://github.com/jenkinsci/pipeline-aws-plugin**). 
 > We can see that the primary function are explained, while some arguments in method are not. 
 > So, Here is my practice and experience.
 
@@ -169,6 +171,33 @@ Here are what i’m used:
     }
 
 [Build a Jenkins Pipeline to Upload Files to AWS S3](https://noahhsu.medium.com/jenkins-pipeline-practice-using-git-maven-docker-aws-s3-teams-4120dd64cbc4)
+
+### Example
+
+Detailed steps:
+
+1. Install Pipeline AWS Plugin. Go to Manage Jenkins -> Manage Plugins -> Available tab -> Filter by 'Pipeline AWS'. Install the plugin.
+2. Add Credentials as per your environment. Example here: Jenkins > Credentials > System > Global credentials (unrestricted) -> Add Kind = AWS Credentials and add your AWS credentials Note the ID
+3. Then in your Pipeline project (Similar to the code I use)
+
+        stage('Upload') {
+
+            dir('path/to/your/project/workspace'){
+
+                pwd(); //Log current directory
+
+                withAWS(region:'yourS3Region',credentials:'yourIDfromStep2') {
+
+                     def identity=awsIdentity();//Log AWS credentials
+
+                    // Upload files from working directory 'dist' in your project workspace
+                    s3Upload(bucket:"yourBucketName", workingDir:'dist', includePathPattern:'**/*');
+                }
+
+            };
+        }
+
+[Jenkins pipeline: how to upload artifacts with s3 plugin](https://stackoverflow.com/questions/42074736/jenkins-pipeline-how-to-upload-artifacts-with-s3-plugin)
 
 ## Restart
 
