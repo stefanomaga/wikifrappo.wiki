@@ -734,7 +734,9 @@ SwitchSelector will stretch to fill its parent size (both width and height), so 
 
 [react-switch-selector](https://www.npmjs.com/package/react-switch-selector)
 
-## AXIOS
+## ReST
+
+### AXIOS
 
 Axios is a popular JavaScript library for making HTTP requests, and it works great with React. Axios makes it easy to send asynchronous HTTP requests to `REST` **endpoints** and perform CRUD operations (create, read, update and delete), as well as handle the responses.
 
@@ -772,6 +774,26 @@ Then, you’ll need to import Axios into your React component to use it, like th
     export default App;
 
 [How to Make API Calls in React With Examples](https://builtin.com/software-engineering-perspectives/react-api)
+
+### JSON
+
+**Converting Objects to Strings or Numbers**
+One way to fix the error is to convert the object to a string or number before passing it as a child. 
+For example:
+
+    export default function App() {
+      const message = { text: "Hello world!" };
+      return (
+        <div>
+          {JSON.stringify(message)}
+        </div>
+      );
+    }
+
+In this example, we convert the `message` object to a string using the `JSON.stringify()` method before passing it as a child element. 
+This will prevent the “Objects Are Not Valid as a React Child” error from occurring.
+
+[How To Fix the “Objects Are Not Valid as a React Child” Error](https://kinsta.com/knowledgebase/objects-are-not-valid-as-a-react-child/)
 
 ## NPM
 
