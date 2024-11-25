@@ -270,6 +270,10 @@ Enter `yes`.
 
 [How to redirect HTTP to HTTPS using S3, Cloudfront, and Route 53 using naked domains?](https://stackoverflow.com/questions/41710718/how-to-redirect-http-to-https-using-s3-cloudfront-and-route-53-using-naked-dom)
 
+## S3
+
+[How do I use CloudFront to serve HTTPS requests for my Amazon S3 bucket?](https://www.youtube.com/watch?v=9Yzv8JmiSks)
+
 # Spring WebFlux 
 
 ## Maven
