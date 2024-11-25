@@ -1,3 +1,11 @@
+# NO POM
+
+> you should run mvn clean command in the path of pom.xml
+
+> for example if you have pom.xml in C:\javapro\first_example then you should run the command in this path.
+
+[goal you specified requires a project to execute but there is no POM in this directory](https://stackoverflow.com/questions/67938054/goal-you-specified-requires-a-project-to-execute-but-there-is-no-pom-in-this-dir)
+
 # Reactor BOM
 
 **Maven Installation**
