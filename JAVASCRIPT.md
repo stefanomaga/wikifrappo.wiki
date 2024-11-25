@@ -864,6 +864,15 @@ Solution: Go to `C:\Windows\System32` directory and delete `java.exe` (or rename
 
 [React Native Error - yarn' is not recognized as an internal or external command](https://stackoverflow.com/questions/43313178/react-native-error-yarn-is-not-recognized-as-an-internal-or-external-command)
 
+### CORS
+
+> Run `npm install cors --save` from the command line in the main project directory to install it and add it to your package.json
+
+> It is possible that the cors module was separated from the main express package a long time ago, and the code you are using was written before that. 
+> (Or never was a part of it, to begin with)
+
+[Error: Cannot find module 'cors'](https://stackoverflow.com/questions/47706022/error-cannot-find-module-cors)
+
 ## Plugin
 
 ### vitejs
