@@ -119,6 +119,10 @@ You can then interact with your pages from the bucket as if they were hosted on 
 
 # EC2
 
+## Launch
+
+[AWS How to Launch an EC2 instance? - Step by Step tutorial (Part-4)](https://www.youtube.com/watch?v=2zeoNC4cdTA)
+
 ## Deploy
 
 ### Install Java & Deploy App
