@@ -6,6 +6,20 @@
 
 [goal you specified requires a project to execute but there is no POM in this directory](https://stackoverflow.com/questions/67938054/goal-you-specified-requires-a-project-to-execute-but-there-is-no-pom-in-this-dir)
 
+# Command NOT Recognized
+
+1. Right click on My Computer >> Properties >> Advanced system settings >> **System Properties** window will get displayed Under Advanced >> Environment Variables
+2. Click on **New** to set Environment Variables
+3. Variable name: **JAVA_HOME** Variable value: C:\Program Files\Java\jdk1.8.0_121
+4. Variable name: **M2** Variable value: %M2_HOME%\bin
+5. Variable name: **M2_HOME** Variable value: C:\Program Files\Apache Software Foundation\apache-maven-3.5.0
+6. Variable name: **Path** Variable value: %M2_HOME%\bin
+7. Then click on Ok, ok, ok. Now restart you command prompt and check again with “mvn --version” to verify the mvn is running, you may **restart** your system also.
+
+It should be working now.
+
+[mvn command is not recognized as an internal or external command](https://stackoverflow.com/questions/19090928/mvn-command-is-not-recognized-as-an-internal-or-external-command)
+
 # Reactor BOM
 
 **Maven Installation**
