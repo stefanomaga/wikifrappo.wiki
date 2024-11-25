@@ -35,3 +35,15 @@ edit: added fixed commands:
     openssl pkcs12 -in filename.pfx -clcerts -nokeys -out filename.crt 
 
 [Generate .key and .crt from PKCS12 file?](https://serverfault.com/questions/413832/generate-key-and-crt-from-pkcs12-file)
+
+# Fix: PEM
+
+> I had the same problem last week. Google's instructions are lacking...
+
+Your PEM file has this line:
+
+    -----BEGIN RSA PRIVATE KEY-----
+
+> Delete everything above this line and it will work.
+
+[App Engine: The private key you've selected does not appear to be valid](https://stackoverflow.com/questions/32891819/app-engine-the-private-key-youve-selected-does-not-appear-to-be-valid)
