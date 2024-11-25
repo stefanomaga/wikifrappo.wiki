@@ -223,7 +223,13 @@ Enter `yes`.
 
 # ACM
 
+## Configure Certificate
+
 [How can I configure ACM certificates for my website hosted on an EC2 instance?](https://www.youtube.com/watch?v=5cEPIWrWuXo)
+
+## Import Certificate
+
+[Importing SSL Certificate to AWS Certificate Manager | How to add an SSL certificate to AWS ACM](https://www.youtube.com/watch?v=wgfl_aOA4D8)
 
 # Root Access Key
 
