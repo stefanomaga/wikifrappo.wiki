@@ -734,6 +734,45 @@ SwitchSelector will stretch to fill its parent size (both width and height), so 
 
 [react-switch-selector](https://www.npmjs.com/package/react-switch-selector)
 
+## AXIOS
+
+Axios is a popular JavaScript library for making HTTP requests, and it works great with React. Axios makes it easy to send asynchronous HTTP requests to `REST` **endpoints** and perform CRUD operations (create, read, update and delete), as well as handle the responses.
+
+To use Axios in your React application you first need to install it. You can install Axios by running the following command in your terminal:
+
+    npm install axios
+
+Then, you’ll need to import Axios into your React component to use it, like this:
+
+    import React, { useState, useEffect } from 'react';
+    import axios from 'axios';
+
+    function App() {
+      const [posts, setPosts] = useState([]);
+
+      useEffect(() => {
+        axios.get('https://jsonplaceholder.typicode.com/posts')
+          .then(response => {
+            setPosts(response.data);
+          })
+          .catch(error => {
+            console.error(error);
+          });
+      }, []);
+
+      return (
+        <ul>
+          {posts.map(post => (
+            <li key={post.id}>{post.title}</li>
+          ))}
+        </ul>
+      );
+    }
+
+    export default App;
+
+[How to Make API Calls in React With Examples](https://builtin.com/software-engineering-perspectives/react-api)
+
 ## NPM
 
 ### Error [\AppData\Roaming\npm]
